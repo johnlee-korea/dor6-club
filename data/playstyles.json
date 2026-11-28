@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:37:51.763Z",
+  "updated": "2026-11-28T22:08:49.253Z",
   "baselineUpdated": "2026-11-23T00:05:26.845Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -708,56 +708,56 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.215,
+          "v": 0.216,
           "avg": 0.137,
-          "z": 1.85,
+          "z": 1.89,
           "key": true
         },
         {
           "k": "effRate",
           "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.848,
+          "v": 0.849,
           "avg": 0.799,
-          "z": 0.92,
+          "z": 0.93,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.409,
+          "v": 0.413,
           "avg": 0.301,
-          "z": 0.8,
+          "z": 0.83,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "lateGoal",
-          "label": "후반 득점 비율",
-          "unit": "%",
-          "v": 0.465,
-          "avg": 0.586,
-          "z": -1.71,
-          "key": false
-        },
-        {
           "k": "shots",
           "label": "경기당 슈팅",
           "unit": "",
-          "v": 5.26,
+          "v": 5.16,
           "avg": 6.693,
-          "z": -1.44,
+          "z": -1.54,
+          "key": false
+        },
+        {
+          "k": "lateGoal",
+          "label": "후반 득점 비율",
+          "unit": "%",
+          "v": 0.48,
+          "avg": 0.586,
+          "z": -1.49,
           "key": false
         },
         {
           "k": "gf",
           "label": "경기당 득점",
           "unit": "",
-          "v": 2.54,
+          "v": 2.5,
           "avg": 3.171,
-          "z": -1.33,
+          "z": -1.42,
           "key": true
         }
       ]
