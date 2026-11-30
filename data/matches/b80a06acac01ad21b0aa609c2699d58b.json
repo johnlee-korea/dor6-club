@@ -1,6 +1,6 @@
 {
   "ouid": "b80a06acac01ad21b0aa609c2699d58b",
-  "updated": "2026-11-30T20:07:58.869Z",
+  "updated": "2026-11-30T22:07:06.064Z",
   "knownMatchIds": [
     "6ab305b02816420e713ffacb",
     "6ab302fa6d73957b479d0d4a",
@@ -878,9 +878,475 @@
     "6b0db63de48d602c61251a4b",
     "6b0db3aafc5c9f960f1af976",
     "6b0db138ddde8343efbce24a",
-    "6b0daeb9895ace58192a7d6d"
+    "6b0daeb9895ace58192a7d6d",
+    "6b0dc74e4544f7290c2df913"
   ],
   "matches": [
+    {
+      "matchId": "6b0dc74e4544f7290c2df913",
+      "matchType": 40,
+      "matchDate": "2026-11-30T19:09:01",
+      "result": "win",
+      "goalFor": 4,
+      "goalAgainst": 3,
+      "opponentOuid": "2dd2edb174f63716078ffc324199edd1",
+      "opponentNick": "미드필더",
+      "stats": {
+        "possession": 45,
+        "shootTotal": 6,
+        "effectiveShoot": 6,
+        "passTry": 90,
+        "passSuccess": 82,
+        "tackle": 8,
+        "foul": 1,
+        "corner": 3
+      },
+      "lineup": [
+        {
+          "spId": 821000570,
+          "spPosition": 28,
+          "spGrade": 8
+        },
+        {
+          "spId": 272001040,
+          "spPosition": 28,
+          "spGrade": 12
+        },
+        {
+          "spId": 100001109,
+          "spPosition": 6,
+          "spGrade": 10
+        },
+        {
+          "spId": 861005099,
+          "spPosition": 7,
+          "spGrade": 11
+        },
+        {
+          "spId": 877005680,
+          "spPosition": 26,
+          "spGrade": 11
+        },
+        {
+          "spId": 206024630,
+          "spPosition": 0,
+          "spGrade": 13
+        },
+        {
+          "spId": 100138449,
+          "spPosition": 17,
+          "spGrade": 8
+        },
+        {
+          "spId": 868192181,
+          "spPosition": 24,
+          "spGrade": 11
+        },
+        {
+          "spId": 886214098,
+          "spPosition": 11,
+          "spGrade": 11
+        },
+        {
+          "spId": 100214101,
+          "spPosition": 19,
+          "spGrade": 10
+        },
+        {
+          "spId": 830228130,
+          "spPosition": 28,
+          "spGrade": 8
+        },
+        {
+          "spId": 836231747,
+          "spPosition": 28,
+          "spGrade": 5
+        },
+        {
+          "spId": 885240638,
+          "spPosition": 9,
+          "spGrade": 12
+        },
+        {
+          "spId": 848241096,
+          "spPosition": 3,
+          "spGrade": 11
+        },
+        {
+          "spId": 878255654,
+          "spPosition": 4,
+          "spGrade": 11
+        },
+        {
+          "spId": 810258648,
+          "spPosition": 28,
+          "spGrade": 13
+        },
+        {
+          "spId": 805266789,
+          "spPosition": 28,
+          "spGrade": 6
+        },
+        {
+          "spId": 830269093,
+          "spPosition": 28,
+          "spGrade": 8
+        }
+      ],
+      "oppLineup": [
+        {
+          "spId": 868005589,
+          "spPosition": 12,
+          "spGrade": 11
+        },
+        {
+          "spId": 861037576,
+          "spPosition": 21,
+          "spGrade": 11
+        },
+        {
+          "spId": 868045674,
+          "spPosition": 28,
+          "spGrade": 11
+        },
+        {
+          "spId": 866177003,
+          "spPosition": 15,
+          "spGrade": 11
+        },
+        {
+          "spId": 877182521,
+          "spPosition": 13,
+          "spGrade": 11
+        },
+        {
+          "spId": 868183277,
+          "spPosition": 16,
+          "spGrade": 11
+        },
+        {
+          "spId": 289193041,
+          "spPosition": 0,
+          "spGrade": 13
+        },
+        {
+          "spId": 867200145,
+          "spPosition": 6,
+          "spGrade": 11
+        },
+        {
+          "spId": 260204963,
+          "spPosition": 28,
+          "spGrade": 13
+        },
+        {
+          "spId": 852205452,
+          "spPosition": 4,
+          "spGrade": 11
+        },
+        {
+          "spId": 815206585,
+          "spPosition": 28,
+          "spGrade": 13
+        },
+        {
+          "spId": 866226161,
+          "spPosition": 28,
+          "spGrade": 11
+        },
+        {
+          "spId": 810228618,
+          "spPosition": 7,
+          "spGrade": 13
+        },
+        {
+          "spId": 280232656,
+          "spPosition": 28,
+          "spGrade": 13
+        },
+        {
+          "spId": 834233096,
+          "spPosition": 3,
+          "spGrade": 11
+        },
+        {
+          "spId": 834239053,
+          "spPosition": 10,
+          "spGrade": 13
+        },
+        {
+          "spId": 866241637,
+          "spPosition": 28,
+          "spGrade": 11
+        },
+        {
+          "spId": 848252371,
+          "spPosition": 28,
+          "spGrade": 11
+        }
+      ],
+      "styleRaw": {
+        "end": 0,
+        "pos": 45,
+        "rt": 4.21111,
+        "dr": 58,
+        "off": 1,
+        "ck": 3,
+        "fl": 1,
+        "cd": 0,
+        "pT": 90,
+        "pS": 82,
+        "spT": 70,
+        "lpT": 4,
+        "tpT": 4,
+        "lobT": 0,
+        "sT": 6,
+        "eS": 6,
+        "g": 4,
+        "gH": 0,
+        "sO": 0,
+        "gO": 0,
+        "gI": 4,
+        "gSet": 0,
+        "tT": 14,
+        "tS": 8,
+        "bT": 8,
+        "ga": 3
+      },
+      "ctrl": "gamepad",
+      "cards": {
+        "y": 0,
+        "r": 0
+      },
+      "pStats": [
+        [
+          100001109,
+          6,
+          0,
+          0,
+          5.5,
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          861005099,
+          7,
+          0,
+          0,
+          5.9,
+          0,
+          4,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          877005680,
+          26,
+          1,
+          1,
+          8.1,
+          1,
+          10,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          206024630,
+          0,
+          0,
+          0,
+          5.5,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          100138449,
+          17,
+          1,
+          0,
+          6.9,
+          1,
+          5,
+          4,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          868192181,
+          24,
+          2,
+          0,
+          8.8,
+          3,
+          16,
+          7,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          886214098,
+          11,
+          0,
+          0,
+          6.7,
+          0,
+          11,
+          7,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          100214101,
+          19,
+          0,
+          2,
+          7.9,
+          0,
+          6,
+          8,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          885240638,
+          9,
+          0,
+          0,
+          7.6,
+          1,
+          17,
+          8,
+          2,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          848241096,
+          3,
+          0,
+          1,
+          7.2,
+          0,
+          6,
+          1,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          878255654,
+          4,
+          0,
+          0,
+          5.7,
+          0,
+          4,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "shots": [
+        [
+          1930,
+          0.92,
+          0.6,
+          1,
+          7,
+          868192181,
+          100138449
+        ],
+        [
+          3193,
+          0.87,
+          0.46,
+          1,
+          14,
+          885240638,
+          100214101
+        ],
+        [
+          3867,
+          0.93,
+          0.43,
+          3,
+          2,
+          868192181,
+          100214101
+        ],
+        [
+          4117,
+          0.93,
+          0.58,
+          3,
+          7,
+          868192181,
+          100214101
+        ],
+        [
+          4783,
+          0.91,
+          0.66,
+          3,
+          7,
+          877005680,
+          848241096
+        ],
+        [
+          5331,
+          0.89,
+          0.58,
+          3,
+          6,
+          100138449,
+          877005680
+        ]
+      ],
+      "oppGoals": [
+        351,
+        2237,
+        3991
+      ]
+    },
     {
       "matchId": "6b0dc4df3114a55bc82d0534",
       "matchType": 40,
