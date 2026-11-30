@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:44:13.780Z",
+  "updated": "2026-11-30T02:08:26.656Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -3689,33 +3689,33 @@
     },
     "9052276188238316b9fc057307e0d58c": {
       "ctrl": "gamepad",
-      "games": 327,
+      "games": 331,
       "ace": [
         {
           "spId": 861013743,
           "group": "DM",
           "pos": 11,
-          "games": 14,
+          "games": 18,
           "metric": "int",
-          "value": 1.57,
+          "value": 1.56,
           "base": 0.84,
-          "z": 2.1,
+          "z": 2.05,
           "title": {
             "emoji": "🧹",
             "name": "진공청소기"
           },
-          "goals": 4,
+          "goals": 5,
           "assists": 4
         },
         {
           "spId": 878261299,
           "group": "DM",
           "pos": 9,
-          "games": 16,
+          "games": 20,
           "metric": "int",
-          "value": 1.56,
+          "value": 1.45,
           "base": 0.84,
-          "z": 2.07,
+          "z": 1.75,
           "title": {
             "emoji": "🧹",
             "name": "진공청소기"
@@ -3724,85 +3724,85 @@
           "assists": 2
         },
         {
-          "spId": 866277427,
-          "group": "CB",
-          "pos": 4,
-          "games": 16,
-          "metric": "win",
-          "value": 3.38,
-          "base": 2.6,
-          "z": 1.42,
+          "spId": 848252371,
+          "group": "AM",
+          "pos": 18,
+          "games": 18,
+          "metric": "pas",
+          "value": 15.72,
+          "base": 10.87,
+          "z": 1.21,
           "title": {
-            "emoji": "🥷",
-            "name": "볼 탈취왕"
+            "emoji": "📨",
+            "name": "패스 마스터"
           },
-          "goals": 1,
-          "assists": 0
+          "goals": 20,
+          "assists": 10
         }
       ],
       "goalMins": {
         "for": [
           105,
           133,
-          129,
+          131,
           159,
-          168,
-          132,
+          169,
+          137,
           55
         ],
         "against": [
-          106,
+          107,
           116,
-          112,
-          152,
-          131,
+          115,
+          153,
+          133,
           123,
           38
         ]
       },
-      "comebacks": 53,
-      "lateWinners": 34,
+      "comebacks": 54,
+      "lateWinners": 35,
       "manner": {
-        "games": 327,
+        "games": 331,
         "yellow": 9,
         "red": 2,
-        "foul": 308,
-        "score": 1.04
+        "foul": 309,
+        "score": 1.03
       },
       "guide": {
         "v": 2,
-        "games": 327,
+        "games": 331,
         "split": true,
         "minSide": 15,
         "wlMembers": 20,
-        "summary": "327경기 141승 73무 113패 (승률 43%) · 경기당 득점 2.7 · 실점 2.4. 가장 먼저 손볼 곳은 오프사이드예요.",
+        "summary": "331경기 143승 73무 115패 (승률 43%) · 경기당 득점 2.7 · 실점 2.4. 가장 먼저 손볼 곳은 결정력이에요.",
         "strengths": [],
         "weaknesses": [
-          {
-            "k": "offside",
-            "label": "오프사이드",
-            "v": "0.7",
-            "avg": "0.5",
-            "z": 0.95,
-            "win": "0.7",
-            "lose": "0.7",
-            "sig": false,
-            "cw": "0.5",
-            "cl": "0.5",
-            "text": "오프사이드가 많아요. 스루패스 타이밍을 반 박자 늦추거나 공격수 움직임을 확인해 보세요. 목표: 랭커 평균 0.5."
-          },
           {
             "k": "finish",
             "label": "결정력",
             "v": "41%",
             "avg": "47%",
-            "z": -0.93,
+            "z": -0.95,
             "win": "47%",
             "lose": "31%",
             "sig": false,
             "cw": "47%",
             "cl": "30%",
             "text": "슈팅 대비 골이 적어요. 먼 거리·각도 없는 슈팅을 줄이고 박스 안 좋은 자리까지 한 번 더 연결해 보세요. 목표: 랭커 평균 47%."
+          },
+          {
+            "k": "offside",
+            "label": "오프사이드",
+            "v": "0.7",
+            "avg": "0.5",
+            "z": 0.94,
+            "win": "0.7",
+            "lose": "0.7",
+            "sig": false,
+            "cw": "0.5",
+            "cl": "0.5",
+            "text": "오프사이드가 많아요. 스루패스 타이밍을 반 박자 늦추거나 공격수 움직임을 확인해 보세요. 목표: 랭커 평균 0.5."
           },
           {
             "k": "effRate",
@@ -3841,7 +3841,7 @@
             "label": "짧은 패스 비율",
             "v": "57%",
             "avg": "71%",
-            "z": -1.66,
+            "z": -1.65,
             "win": "58%",
             "lose": "56%",
             "sig": false,
@@ -3854,9 +3854,9 @@
             "label": "블락 시도",
             "v": "3.4",
             "avg": "4.3",
-            "z": -1.2,
+            "z": -1.22,
             "win": "3.0",
-            "lose": "3.6",
+            "lose": "3.5",
             "sig": false,
             "cw": "3.9",
             "cl": "4.2",
@@ -3864,7 +3864,7 @@
           }
         ],
         "time": [
-          "역전승 53번 · 80분 이후 결승골(극장골) 34번."
+          "역전승 54번 · 80분 이후 결승골(극장골) 35번."
         ]
       }
     },
@@ -5342,9 +5342,9 @@
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "comebacks": 53,
-        "lateWinners": 34,
-        "games": 327
+        "comebacks": 54,
+        "lateWinners": 35,
+        "games": 331
       },
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -5365,9 +5365,9 @@
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "comebacks": 53,
-        "lateWinners": 34,
-        "games": 327
+        "comebacks": 54,
+        "lateWinners": 35,
+        "games": 331
       },
       {
         "ouid": "e09247d71b35284f7ac9ed156f9d74bf",
