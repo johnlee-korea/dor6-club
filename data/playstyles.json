@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:08:31.547Z",
+  "updated": "2026-12-06T12:08:30.058Z",
   "baselineUpdated": "2026-11-30T00:44:13.712Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1677,18 +1677,18 @@
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.175,
+          "v": 0.174,
           "avg": 0.099,
-          "z": 1.01,
+          "z": 1,
           "key": false
         },
         {
           "k": "offside",
           "label": "오프사이드",
           "unit": "",
-          "v": 0.66,
+          "v": 0.68,
           "avg": 0.503,
-          "z": 0.66,
+          "z": 0.74,
           "key": false
         },
         {
@@ -1697,7 +1697,7 @@
           "unit": "%",
           "v": 0.07,
           "avg": 0.053,
-          "z": 0.61,
+          "z": 0.64,
           "key": true
         }
       ],
@@ -1706,9 +1706,9 @@
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.553,
+          "v": 0.549,
           "avg": 0.705,
-          "z": -1.85,
+          "z": -1.89,
           "key": true
         },
         {
@@ -1734,11 +1734,11 @@
     "980d209770b51f1cc39d22e82cb2d01c": {
       "games": 50,
       "style": {
-        "name": "로또 롱패스",
-        "line": "멀리 차고 기도한다",
+        "name": "크로스-헤더 공식",
+        "line": "측면에서 올리고 머리로 끝낸다",
         "basis": [
-          "longRatio+",
-          "passRate-"
+          "headShot+",
+          "lobRatio+"
         ]
       },
       "highs": [
@@ -1746,56 +1746,56 @@
           "k": "longRatio",
           "label": "롱패스 비율",
           "unit": "%",
-          "v": 0.121,
+          "v": 0.12,
           "avg": 0.053,
-          "z": 2.51,
-          "key": true
+          "z": 2.46,
+          "key": false
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.414,
+          "v": 0.424,
           "avg": 0.178,
-          "z": 2.14,
-          "key": false
+          "z": 2.23,
+          "key": true
         },
         {
           "k": "lobRatio",
           "label": "띄우는 패스 비율",
           "unit": "%",
-          "v": 0.026,
+          "v": 0.027,
           "avg": 0.013,
-          "z": 1.5,
-          "key": false
+          "z": 1.6,
+          "key": true
         }
       ],
       "lows": [
-        {
-          "k": "effRate",
-          "label": "유효슈팅 비율",
-          "unit": "%",
-          "v": 0.718,
-          "avg": 0.795,
-          "z": -1.38,
-          "key": false
-        },
         {
           "k": "passRate",
           "label": "패스 성공률",
           "unit": "%",
           "v": 0.858,
           "avg": 0.886,
-          "z": -1.38,
-          "key": true
+          "z": -1.36,
+          "key": false
         },
         {
-          "k": "shortRatio",
-          "label": "짧은 패스 비율",
+          "k": "effRate",
+          "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.612,
-          "avg": 0.705,
-          "z": -1.14,
+          "v": 0.72,
+          "avg": 0.795,
+          "z": -1.35,
+          "key": false
+        },
+        {
+          "k": "finesse",
+          "label": "감아차기 비율",
+          "unit": "%",
+          "v": 0.198,
+          "avg": 0.332,
+          "z": -1.13,
           "key": false
         }
       ]
