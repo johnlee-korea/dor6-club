@@ -1,15 +1,8 @@
 {
-  "updated": "2026-12-06T06:09:23.104Z",
+  "updated": "2026-12-06T08:09:15.744Z",
   "week": {
-    "from": "2026-11-29T06:09:23.104Z",
+    "from": "2026-11-29T08:09:15.744Z",
     "rows": [
-      {
-        "ouid": "9052276188238316b9fc057307e0d58c",
-        "nick": "휴민트",
-        "games": 106,
-        "wins": 46,
-        "winRate": 43
-      },
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
         "nick": "미드필더",
@@ -18,9 +11,16 @@
         "winRate": 50
       },
       {
+        "ouid": "9052276188238316b9fc057307e0d58c",
+        "nick": "휴민트",
+        "games": 101,
+        "wins": 44,
+        "winRate": 44
+      },
+      {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
         "nick": "찬빛",
-        "games": 95,
+        "games": 96,
         "wins": 43,
         "winRate": 45
       },
@@ -32,11 +32,11 @@
         "winRate": 40
       },
       {
-        "ouid": "0ec85bc04c006744f49a284cd624bbbb",
-        "nick": "땜쟁",
-        "games": 70,
-        "wins": 39,
-        "winRate": 56
+        "ouid": "0d3885c2f5c8446370d0bce6c5a2cbf3",
+        "nick": "거터",
+        "games": 72,
+        "wins": 44,
+        "winRate": 61
       }
     ]
   },
@@ -1153,18 +1153,18 @@
       }
     },
     "0d3885c2f5c8446370d0bce6c5a2cbf3": {
-      "games": 865,
+      "games": 869,
       "form": [
         "lose",
         "win",
         "win",
         "win",
-        "win",
-        "draw",
-        "win",
+        "lose",
         "win",
         "win",
-        "win"
+        "win",
+        "win",
+        "draw"
       ],
       "streak": {
         "type": "lose",
@@ -1403,8 +1403,9 @@
       }
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
-      "games": 209,
+      "games": 210,
       "form": [
+        "lose",
         "draw",
         "win",
         "lose",
@@ -1413,10 +1414,12 @@
         "win",
         "draw",
         "lose",
-        "win",
-        "lose"
+        "win"
       ],
-      "streak": null,
+      "streak": {
+        "type": "lose",
+        "n": 1
+      },
       "rivals": {
         "nemesis": {
           "ouid": "0ec85bc04c006744f49a284cd624bbbb",
