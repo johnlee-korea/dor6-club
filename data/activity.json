@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T08:15:28.447Z",
+  "updated": "2026-12-06T10:08:31.547Z",
   "week": {
-    "from": "2026-11-29T08:15:28.447Z",
+    "from": "2026-11-29T10:08:31.547Z",
     "rows": [
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -14,8 +14,8 @@
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
         "games": 101,
-        "wins": 44,
-        "winRate": 44
+        "wins": 45,
+        "winRate": 45
       },
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
@@ -27,8 +27,8 @@
       {
         "ouid": "3fb6b5444deacd8c1a0114c7d7369b78",
         "nick": "채온",
-        "games": 91,
-        "wins": 36,
+        "games": 93,
+        "wins": 37,
         "winRate": 40
       },
       {
@@ -1059,22 +1059,22 @@
       }
     },
     "9052276188238316b9fc057307e0d58c": {
-      "games": 965,
+      "games": 969,
       "form": [
-        "lose",
         "lose",
         "win",
         "win",
         "draw",
         "lose",
         "lose",
-        "lose",
         "win",
+        "win",
+        "draw",
         "lose"
       ],
       "streak": {
         "type": "lose",
-        "n": 2
+        "n": 1
       },
       "rivals": {
         "nemesis": {
@@ -1128,8 +1128,10 @@
       }
     },
     "980d209770b51f1cc39d22e82cb2d01c": {
-      "games": 452,
+      "games": 454,
       "form": [
+        "win",
+        "win",
         "lose",
         "draw",
         "win",
@@ -1137,13 +1139,11 @@
         "win",
         "win",
         "lose",
-        "lose",
-        "win",
         "lose"
       ],
       "streak": {
-        "type": "lose",
-        "n": 1
+        "type": "win",
+        "n": 2
       },
       "rivals": {
         "nemesis": null,
@@ -1353,23 +1353,20 @@
       }
     },
     "3fb6b5444deacd8c1a0114c7d7369b78": {
-      "games": 267,
+      "games": 270,
       "form": [
+        "draw",
+        "lose",
+        "win",
         "lose",
         "win",
         "draw",
         "win",
         "draw",
         "lose",
-        "lose",
-        "lose",
-        "win",
-        "draw"
+        "lose"
       ],
-      "streak": {
-        "type": "lose",
-        "n": 1
-      },
+      "streak": null,
       "rivals": {
         "nemesis": null,
         "prey": null,
