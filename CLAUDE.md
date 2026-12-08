@@ -2016,4 +2016,4 @@ README 변경 이력(v2.13.0) · `data/patchnotes.json` · 본 장 '구현 결�
 - **Worker** `worker/src/biz.js`, 경로 `POST /biz/{login,password,activate,session,admin}`(index.js는 연결만). 저장 = KV `BIZ`(`a:<id>` 계정 · `k:<id>` key · `f:`/`g:` 실패 횟수 10분). 저장소가 공개라 GitHub에는 두지 않는다.
 - 암호는 원문 저장 없음(salt + 서버 비밀값 HMAC-SHA256 — 무료 CPU 10ms 한도라 반복 방식 불가). 사용자 토큰은 관리자 토큰과 다른 비밀값으로 서명(서로 통용 안 됨), 12시간. 암호·key 5회 틀리면 10분 잠금. key는 발급받은 계정에서만, 기한은 그 날짜 KST 자정까지.
 - 메뉴 목록 = `biz.js BIZ_MENUS`(지금 `refresh` 갱신 하나) — 프로그램 `MenuCatalog`와 id를 맞출 것.
-- 검수: `npm run biz:test` 30항목(가짜 KV) · 스모크 39/39. **배포 전**: `wrangler kv namespace create BIZ` → wrangler.toml 바인딩 추가 → `wrangler deploy` 필요(2026-12-08 Cloudflare 로그인 만료로 미완료). 관리자 화면 실제 조작은 배포 후 확인.
+- 검수: `npm run biz:test` 30항목(가짜 KV) · 스모크 39/39. KV `BIZ` 생성·바인딩·`wrangler deploy` 완료(2026-12-08). 같은 날 메뉴 `upgrade`(참석) 추가 — 기존 key는 [기한·메뉴 수정]에서 참석을 체크해야 쓸 수 있음. 관리자 화면 실제 조작은 미확인.

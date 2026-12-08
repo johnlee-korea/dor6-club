@@ -21,7 +21,8 @@
 
 /* 프로그램의 메뉴 목록 — 프로그램(MenuCatalog.cs)과 같은 id를 쓴다. 메뉴가 늘면 양쪽에 추가한다. */
 export const BIZ_MENUS = [
-  { id: "refresh", name: "갱신" }
+  { id: "refresh", name: "갱신" },
+  { id: "upgrade", name: "참석" },
 ];
 
 export const INITIAL_PASSWORD = "dor6";
