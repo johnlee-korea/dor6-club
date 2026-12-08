@@ -20,6 +20,16 @@ function initAdmin() {
   $("pw").addEventListener("keydown", (e) => { if (e.key === "Enter") doLogin(); });
   $("logout-btn").addEventListener("click", () => { auth.logout(); location.reload(); });
   $("add-btn").addEventListener("click", doAdd);
+
+  // v2.30.0 탭 전환: 클럽 관리 / 영업비밀-계정 (처음 열 때만 목록을 불러온다)
+  let bizLoaded = false;
+  document.querySelectorAll("[data-admin-tab]").forEach((btn) => btn.addEventListener("click", () => {
+    const tab = btn.dataset.adminTab;
+    document.querySelectorAll("[data-admin-tab]").forEach((b) => b.classList.toggle("primary", b === btn));
+    $("tab-club").style.display = tab === "club" ? "" : "none";
+    $("tab-biz").style.display = tab === "biz" ? "" : "none";
+    if (tab === "biz" && !bizLoaded && window.loadBizAdmin) { bizLoaded = true; window.loadBizAdmin(); }
+  }));
 }
 
 async function doLogin() {

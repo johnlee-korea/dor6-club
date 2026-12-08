@@ -10,6 +10,7 @@
     "build": "npm run collect && npm run aggregate",
     "test": "node scripts/smoke-test.mjs",
     "baseline": "node --env-file=.env scripts/ranker-baseline.js",
+    "biz:test": "node scripts/biz-test.mjs",
     "league:test": "node scripts/league/balance-test.js",
     "league:verify": "node scripts/league/verify.js",
     "league:archive": "node scripts/league/archive.js",

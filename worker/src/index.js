@@ -15,6 +15,7 @@ import { compactMatch } from "../../scripts/lib/manage.js";
 import { RANK_RT, rankSearchUrl, parseRankSearch } from "../../scripts/lib/rank.js";
 import { leagueRoute, leagueScheduled, LEAGUE_SNAPSHOT_CRON, LEAGUE_ARCHIVE_CRON } from "./league.js";
 import { careerSync } from "./career.js";
+import { bizRoute } from "./biz.js";
 
 const TOKEN_TTL = 60 * 60 * 6; // 6시간
 const COLLECT_WORKFLOW = "collect.yml"; // .github/workflows/ 아래 수집 워크플로 파일명
@@ -95,6 +96,14 @@ export default {
         const body = await request.json().catch(() => ({}));
         const data = await careerSync(body, env);
         return json(data, data.error ? 400 : 200);
+      }
+
+      // '영업비밀' 프로그램 계정·사용 권한 key (v2.30.0, biz.js)
+      //   login·password·activate·session = 프로그램 사용자(자체 토큰), admin = 관리자 로그인 필요
+      if (url.pathname.startsWith("/biz/") && request.method === "POST") {
+        const body = await request.json().catch(() => ({}));
+        const r = await bizRoute(url.pathname.slice(5), body, request, env, () => requireAuth(request, env));
+        return json(r.data, r.status);
       }
 
       // 이하 인증 필요

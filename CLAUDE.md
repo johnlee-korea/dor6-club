@@ -2009,3 +2009,11 @@ README 변경 이력(v2.13.0) · `data/patchnotes.json` · 본 장 '구현 결�
 - **반영**: `scripts/sync-nicks.js`(`syncNicks` 순수 함수) — collect.yml에서 수집 → **닉 동기화** → 집계 순. 다르면 ingameNick 교체 + 예전 닉 `prevNicks`(최근 5, 지금 닉과 같은 건 제외). 닉 조회 실패(빈 값)면 건드리지 않음. 클럽원 검색은 prevNicks도 찾음(화면에 예전 닉 표시는 안 함 — 사용자 결정).
 - **충돌 위험**: 관리자 등록·삭제가 수집 중(약 10분)에 일어나고 같은 회차에 닉 변경까지 겹치면 collect 커밋의 rebase가 members.json에서 충돌해 그 회차 커밋 실패 → 다음 회차가 다시 수집·동기화하므로 자동 복구(경기는 넥슨에 30일 보관).
 - **관리자 목록**: Worker `/members {action:"list"}`(GitHub API 직접 읽기) + add/delete 응답에 `members` → 화면 즉시 갱신(Pages 재빌드 1~2분 지연 없음). 등록 성공 후 없는 `#new-talk` 입력칸(톡방 닉 제거 때 남은 코드)을 비우다 예외 → 오류 문구·목록 미갱신이던 버그 수정.
+
+## 35. v2.30.0 관리자 '영업비밀-계정' 탭 — 프로그램 계정·사용 권한 key (2026-12-08, 사용자 요청)
+- 별도 프로그램(`C:\Projects\amount-logger`, 기획은 그쪽 CLAUDE.md 14장)의 로그인 계정과 사용 권한 key를 관리자 페이지에서 관리한다. 클럽 사이트 기능과는 무관.
+- **관리자 화면**: admin.html을 탭 [클럽 관리 | 영업비밀-계정]으로 나눔(`js/admin.js` 전환, 처음 열 때만 로딩). `js/admin-biz.js` — 계정 만들기(ID만, 초기 암호 dor6) · 암호 초기화 · 정지/풀기 · 삭제 · key 발급(사용 기한 날짜 + 허용 메뉴)·기한/메뉴 수정·회수·재발급·복사.
+- **Worker** `worker/src/biz.js`, 경로 `POST /biz/{login,password,activate,session,admin}`(index.js는 연결만). 저장 = KV `BIZ`(`a:<id>` 계정 · `k:<id>` key · `f:`/`g:` 실패 횟수 10분). 저장소가 공개라 GitHub에는 두지 않는다.
+- 암호는 원문 저장 없음(salt + 서버 비밀값 HMAC-SHA256 — 무료 CPU 10ms 한도라 반복 방식 불가). 사용자 토큰은 관리자 토큰과 다른 비밀값으로 서명(서로 통용 안 됨), 12시간. 암호·key 5회 틀리면 10분 잠금. key는 발급받은 계정에서만, 기한은 그 날짜 KST 자정까지.
+- 메뉴 목록 = `biz.js BIZ_MENUS`(지금 `refresh` 갱신 하나) — 프로그램 `MenuCatalog`와 id를 맞출 것.
+- 검수: `npm run biz:test` 30항목(가짜 KV) · 스모크 39/39. **배포 전**: `wrangler kv namespace create BIZ` → wrangler.toml 바인딩 추가 → `wrangler deploy` 필요(2026-12-08 Cloudflare 로그인 만료로 미완료). 관리자 화면 실제 조작은 배포 후 확인.

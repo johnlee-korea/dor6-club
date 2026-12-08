@@ -14,6 +14,11 @@ SITE_URL = "https://johnlee-korea.github.io/dor6-club"   # 전적 검색 분석�
 binding = "CAREER"
 id = "6a5cb4368d474d7588752baa2c69666c"
 
+# '영업비밀' 프로그램 계정·사용 권한 key (v2.30.0, src/biz.js): a:<id> 계정 · k:<id> key
+[[kv_namespaces]]
+binding = "BIZ"
+id = "0555884c75394be4895d390bd17b294a"
+
 # 예약 실행 (UTC) — 2시간마다 05분에 GitHub Actions 수집 워크플로 호출
 # (GitHub 자체 schedule은 누락이 잦아 예비용으로만 사용, collect.yml 참고)
 [triggers]
