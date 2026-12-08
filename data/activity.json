@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T16:08:35.783Z",
+  "updated": "2026-12-08T18:09:29.459Z",
   "week": {
-    "from": "2026-12-01T16:08:35.783Z",
+    "from": "2026-12-01T18:09:29.459Z",
     "rows": [
       {
         "ouid": "3fb6b5444deacd8c1a0114c7d7369b78",
@@ -11,25 +11,25 @@
         "winRate": 43
       },
       {
-        "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
-        "nick": "찬빛",
-        "games": 105,
-        "wins": 45,
-        "winRate": 43
-      },
-      {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "games": 102,
-        "wins": 45,
+        "games": 104,
+        "wins": 46,
         "winRate": 44
+      },
+      {
+        "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
+        "nick": "찬빛",
+        "games": 104,
+        "wins": 44,
+        "winRate": 42
       },
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
         "nick": "미드필더",
-        "games": 77,
-        "wins": 40,
-        "winRate": 52
+        "games": 80,
+        "wins": 42,
+        "winRate": 53
       },
       {
         "ouid": "0ec85bc04c006744f49a284cd624bbbb",
@@ -111,23 +111,20 @@
       }
     },
     "f3804c4f7f55e85ed62f2732aa40eb33": {
-      "games": 836,
+      "games": 843,
       "form": [
-        "win",
+        "draw",
         "lose",
         "lose",
         "win",
         "win",
-        "lose",
-        "lose",
+        "draw",
         "lose",
         "win",
-        "draw"
+        "lose",
+        "lose"
       ],
-      "streak": {
-        "type": "win",
-        "n": 1
-      },
+      "streak": null,
       "rivals": {
         "nemesis": {
           "ouid": "0ec85bc04c006744f49a284cd624bbbb",
@@ -151,11 +148,11 @@
           {
             "ouid": "ec6b3d922b94994ccd28de27367cf479",
             "nick": "쌌따",
-            "games": 77,
-            "win": 24,
-            "draw": 19,
-            "lose": 34,
-            "rate": 39
+            "games": 80,
+            "win": 25,
+            "draw": 20,
+            "lose": 35,
+            "rate": 40
           },
           {
             "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -176,21 +173,21 @@
             "rate": 74
           }
         ],
-        "internalGames": 230
+        "internalGames": 233
       }
     },
     "ec6b3d922b94994ccd28de27367cf479": {
-      "games": 654,
+      "games": 655,
       "form": [
         "draw",
         "win",
-        "win",
-        "win",
         "lose",
         "win",
         "win",
         "lose",
         "win",
+        "win",
+        "lose",
         "win"
       ],
       "streak": null,
@@ -217,11 +214,11 @@
           {
             "ouid": "f3804c4f7f55e85ed62f2732aa40eb33",
             "nick": "문선생",
-            "games": 78,
+            "games": 79,
             "win": 34,
             "draw": 20,
-            "lose": 24,
-            "rate": 52
+            "lose": 25,
+            "rate": 51
           },
           {
             "ouid": "9052276188238316b9fc057307e0d58c",
@@ -242,7 +239,7 @@
             "rate": 30
           }
         ],
-        "internalGames": 151
+        "internalGames": 152
       }
     },
     "a657df6cfcd103e150c3ae1145cd51a8": {
@@ -446,22 +443,22 @@
       }
     },
     "2dd2edb174f63716078ffc324199edd1": {
-      "games": 1169,
+      "games": 1172,
       "form": [
-        "win",
-        "win",
-        "lose",
         "lose",
         "win",
-        "lose",
+        "win",
+        "win",
+        "win",
         "lose",
         "lose",
         "win",
+        "lose",
         "lose"
       ],
       "streak": {
-        "type": "win",
-        "n": 2
+        "type": "lose",
+        "n": 1
       },
       "rivals": {
         "nemesis": {
@@ -502,21 +499,23 @@
             "rate": 32
           },
           {
-            "ouid": "ec6b3d922b94994ccd28de27367cf479",
-            "nick": "쌌따",
-            "games": 18,
-            "win": 11,
-            "draw": 3,
-            "lose": 4,
-            "rate": 67
+            "ouid": "40e7eb538cbc1bf73403ace3a75e403b",
+            "nick": "사이다엔박카스",
+            "games": 19,
+            "win": 18,
+            "draw": 0,
+            "lose": 1,
+            "rate": 95
           }
         ],
-        "internalGames": 306
+        "internalGames": 308
       }
     },
     "c4d139e665756377869b9a9dfc998e6b": {
-      "games": 252,
+      "games": 254,
       "form": [
+        "draw",
+        "draw",
         "win",
         "win",
         "win",
@@ -524,14 +523,9 @@
         "lose",
         "lose",
         "win",
-        "lose",
-        "lose",
         "lose"
       ],
-      "streak": {
-        "type": "win",
-        "n": 4
-      },
+      "streak": null,
       "rivals": {
         "nemesis": null,
         "prey": null,
@@ -993,22 +987,22 @@
       }
     },
     "40e7eb538cbc1bf73403ace3a75e403b": {
-      "games": 489,
+      "games": 491,
       "form": [
         "lose",
         "lose",
         "lose",
         "lose",
-        "win",
+        "lose",
         "lose",
         "win",
-        "win",
+        "lose",
         "win",
         "win"
       ],
       "streak": {
         "type": "lose",
-        "n": 4
+        "n": 6
       },
       "rivals": {
         "nemesis": {
@@ -1058,26 +1052,26 @@
             "rate": 7
           }
         ],
-        "internalGames": 244
+        "internalGames": 246
       }
     },
     "9052276188238316b9fc057307e0d58c": {
-      "games": 1006,
+      "games": 1008,
       "form": [
         "win",
-        "win",
-        "lose",
-        "win",
-        "win",
-        "win",
-        "lose",
-        "win",
         "draw",
-        "draw"
+        "win",
+        "win",
+        "lose",
+        "win",
+        "win",
+        "win",
+        "lose",
+        "win"
       ],
       "streak": {
         "type": "win",
-        "n": 2
+        "n": 1
       },
       "rivals": {
         "nemesis": {
@@ -1174,16 +1168,16 @@
       }
     },
     "10512ddbc79f7b043f02f62eac238b37": {
-      "games": 425,
+      "games": 429,
       "form": [
+        "lose",
+        "lose",
+        "draw",
+        "lose",
         "lose",
         "lose",
         "win",
         "draw",
-        "lose",
-        "win",
-        "lose",
-        "lose",
         "lose",
         "win"
       ],
@@ -1268,8 +1262,10 @@
       }
     },
     "86f3d0f045dea76d5db1c114d38c8c0d": {
-      "games": 264,
+      "games": 266,
       "form": [
+        "win",
+        "lose",
         "win",
         "win",
         "win",
@@ -1277,13 +1273,11 @@
         "draw",
         "win",
         "win",
-        "win",
-        "lose",
-        "lose"
+        "win"
       ],
       "streak": {
         "type": "win",
-        "n": 4
+        "n": 1
       },
       "rivals": {
         "nemesis": null,
