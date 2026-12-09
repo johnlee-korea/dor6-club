@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:08:27.905Z",
+  "updated": "2026-12-09T06:09:20.690Z",
   "baselineUpdated": "2026-11-30T00:44:13.712Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -705,56 +705,56 @@
           "k": "finish",
           "label": "결정력",
           "unit": "%",
-          "v": 0.544,
+          "v": 0.542,
           "avg": 0.473,
-          "z": 0.98,
+          "z": 0.96,
           "key": true
         },
         {
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.176,
+          "v": 0.177,
           "avg": 0.136,
-          "z": 0.78,
+          "z": 0.8,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.419,
+          "v": 0.424,
           "avg": 0.332,
-          "z": 0.74,
+          "z": 0.79,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "wideShot",
-          "label": "측면 각도 슈팅",
-          "unit": "%",
-          "v": 0.155,
-          "avg": 0.297,
-          "z": -2.01,
-          "key": false
-        },
-        {
           "k": "corner",
           "label": "코너킥",
           "unit": "",
-          "v": 0.58,
+          "v": 0.54,
           "avg": 1.484,
-          "z": -1.98,
+          "z": -2.07,
+          "key": false
+        },
+        {
+          "k": "wideShot",
+          "label": "측면 각도 슈팅",
+          "unit": "%",
+          "v": 0.167,
+          "avg": 0.297,
+          "z": -1.84,
           "key": false
         },
         {
           "k": "shots",
           "label": "경기당 슈팅",
           "unit": "",
-          "v": 5.22,
+          "v": 5.2,
           "avg": 6.895,
-          "z": -1.65,
+          "z": -1.67,
           "key": true
         }
       ]
