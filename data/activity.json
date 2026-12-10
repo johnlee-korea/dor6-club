@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T08:08:17.325Z",
+  "updated": "2026-12-10T10:09:29.619Z",
   "week": {
-    "from": "2026-12-03T08:08:17.325Z",
+    "from": "2026-12-03T10:09:29.619Z",
     "rows": [
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
@@ -13,9 +13,16 @@
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
         "nick": "찬빛",
-        "games": 106,
-        "wins": 44,
-        "winRate": 42
+        "games": 100,
+        "wins": 40,
+        "winRate": 40
+      },
+      {
+        "ouid": "b80a06acac01ad21b0aa609c2699d58b",
+        "nick": "Dor6똘콩스",
+        "games": 90,
+        "wins": 49,
+        "winRate": 54
       },
       {
         "ouid": "3fb6b5444deacd8c1a0114c7d7369b78",
@@ -25,17 +32,10 @@
         "winRate": 44
       },
       {
-        "ouid": "b80a06acac01ad21b0aa609c2699d58b",
-        "nick": "Dor6똘콩스",
-        "games": 81,
-        "wins": 45,
-        "winRate": 56
-      },
-      {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
         "nick": "미드필더",
-        "games": 74,
-        "wins": 40,
+        "games": 76,
+        "wins": 41,
         "winRate": 54
       }
     ]
@@ -446,18 +446,18 @@
       }
     },
     "2dd2edb174f63716078ffc324199edd1": {
-      "games": 1193,
+      "games": 1195,
       "form": [
         "lose",
         "win",
+        "lose",
+        "win",
         "draw",
         "lose",
         "win",
         "win",
         "win",
-        "draw",
-        "win",
-        "lose"
+        "draw"
       ],
       "streak": {
         "type": "lose",
@@ -565,22 +565,22 @@
       }
     },
     "0ec85bc04c006744f49a284cd624bbbb": {
-      "games": 851,
+      "games": 863,
       "form": [
         "lose",
         "lose",
-        "draw",
+        "lose",
         "lose",
         "win",
         "win",
         "win",
-        "lose",
+        "win",
         "win",
         "win"
       ],
       "streak": {
         "type": "lose",
-        "n": 2
+        "n": 4
       },
       "rivals": {
         "nemesis": {
@@ -605,11 +605,11 @@
           {
             "ouid": "b80a06acac01ad21b0aa609c2699d58b",
             "nick": "Dor6똘콩스",
-            "games": 31,
-            "win": 16,
+            "games": 41,
+            "win": 22,
             "draw": 3,
-            "lose": 12,
-            "rate": 55
+            "lose": 16,
+            "rate": 56
           },
           {
             "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -630,7 +630,7 @@
             "rate": 71
           }
         ],
-        "internalGames": 68
+        "internalGames": 78
       }
     },
     "3dc0730dd24290345883c55c1c5d4d97": {
@@ -736,8 +736,10 @@
       }
     },
     "f8744e3b6044a3e44de9764d3d3ef81c": {
-      "games": 489,
+      "games": 491,
       "form": [
+        "lose",
+        "win",
         "lose",
         "win",
         "draw",
@@ -745,9 +747,7 @@
         "lose",
         "win",
         "win",
-        "lose",
-        "win",
-        "win"
+        "lose"
       ],
       "streak": {
         "type": "lose",
@@ -804,22 +804,22 @@
       }
     },
     "b80a06acac01ad21b0aa609c2699d58b": {
-      "games": 967,
+      "games": 976,
       "form": [
-        "lose",
-        "lose",
-        "lose",
+        "win",
+        "win",
+        "win",
         "win",
         "lose",
-        "win",
         "lose",
         "lose",
-        "win",
+        "lose",
+        "lose",
         "lose"
       ],
       "streak": {
-        "type": "lose",
-        "n": 3
+        "type": "win",
+        "n": 4
       },
       "rivals": {
         "nemesis": {
@@ -862,14 +862,14 @@
           {
             "ouid": "0ec85bc04c006744f49a284cd624bbbb",
             "nick": "땜쟁",
-            "games": 32,
-            "win": 13,
+            "games": 40,
+            "win": 17,
             "draw": 3,
-            "lose": 16,
-            "rate": 44
+            "lose": 20,
+            "rate": 45
           }
         ],
-        "internalGames": 298
+        "internalGames": 306
       }
     },
     "f607127b51dcfb4f0339aaaf638e70d8": {
