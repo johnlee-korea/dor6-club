@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-11T00:08:29.023Z",
+  "updated": "2026-12-11T02:09:19.659Z",
   "week": {
-    "from": "2026-12-04T00:08:29.023Z",
+    "from": "2026-12-04T02:09:19.659Z",
     "rows": [
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "games": 109,
-        "wins": 48,
-        "winRate": 44
+        "games": 108,
+        "wins": 49,
+        "winRate": 45
       },
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
@@ -1059,20 +1059,23 @@
       }
     },
     "9052276188238316b9fc057307e0d58c": {
-      "games": 1028,
+      "games": 1031,
       "form": [
+        "lose",
+        "win",
+        "win",
         "draw",
         "win",
         "win",
         "win",
         "lose",
         "draw",
-        "lose",
-        "win",
-        "lose",
-        "draw"
+        "lose"
       ],
-      "streak": null,
+      "streak": {
+        "type": "lose",
+        "n": 1
+      },
       "rivals": {
         "nemesis": {
           "ouid": "404c9f3ff9c66b4fb37b08c3ea1860a6",

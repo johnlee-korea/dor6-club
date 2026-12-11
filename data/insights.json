@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:08:29.023Z",
+  "updated": "2026-12-11T02:09:19.659Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -3653,17 +3653,33 @@
     },
     "9052276188238316b9fc057307e0d58c": {
       "ctrl": "gamepad",
-      "games": 412,
+      "games": 413,
       "ace": [
+        {
+          "spId": 861013743,
+          "group": "DM",
+          "pos": 11,
+          "games": 100,
+          "metric": "int",
+          "value": 1.3,
+          "base": 0.84,
+          "z": 1.32,
+          "title": {
+            "emoji": "🧹",
+            "name": "진공청소기"
+          },
+          "goals": 14,
+          "assists": 22
+        },
         {
           "spId": 878261299,
           "group": "DM",
           "pos": 9,
-          "games": 101,
+          "games": 102,
           "metric": "int",
-          "value": 1.29,
+          "value": 1.27,
           "base": 0.84,
-          "z": 1.28,
+          "z": 1.24,
           "title": {
             "emoji": "🧹",
             "name": "진공청소기"
@@ -3672,74 +3688,58 @@
           "assists": 15
         },
         {
-          "spId": 861013743,
-          "group": "DM",
-          "pos": 11,
-          "games": 99,
-          "metric": "int",
-          "value": 1.28,
-          "base": 0.84,
-          "z": 1.27,
-          "title": {
-            "emoji": "🧹",
-            "name": "진공청소기"
-          },
-          "goals": 14,
-          "assists": 20
-        },
-        {
           "spId": 877005471,
           "group": "AM",
           "pos": 18,
-          "games": 14,
+          "games": 15,
           "metric": "drb",
-          "value": 12.79,
+          "value": 12.87,
           "base": 8.82,
-          "z": 1.14,
+          "z": 1.17,
           "title": {
             "emoji": "🪄",
             "name": "드리블 마법사"
           },
-          "goals": 14,
-          "assists": 11
+          "goals": 15,
+          "assists": 12
         }
       ],
       "goalMins": {
         "for": [
-          134,
+          135,
           166,
           178,
-          205,
-          195,
-          191,
-          65
+          208,
+          196,
+          192,
+          66
         ],
         "against": [
           127,
-          145,
+          146,
           142,
           184,
           153,
-          157,
+          158,
           43
         ]
       },
       "comebacks": 64,
       "lateWinners": 43,
       "manner": {
-        "games": 412,
+        "games": 413,
         "yellow": 12,
         "red": 2,
-        "foul": 387,
+        "foul": 388,
         "score": 1.04
       },
       "guide": {
         "v": 2,
-        "games": 412,
+        "games": 413,
         "split": true,
         "minSide": 15,
         "wlMembers": 23,
-        "summary": "412경기 184승 92무 136패 (승률 45%) · 경기당 득점 2.8 · 실점 2.3. 가장 먼저 손볼 곳은 오프사이드예요.",
+        "summary": "413경기 185승 92무 136패 (승률 45%) · 경기당 득점 2.8 · 실점 2.3. 가장 먼저 손볼 곳은 오프사이드예요.",
         "strengths": [],
         "weaknesses": [
           {
@@ -3747,7 +3747,7 @@
             "label": "오프사이드",
             "v": "0.7",
             "avg": "0.5",
-            "z": 0.86,
+            "z": 0.87,
             "win": "0.7",
             "lose": "0.7",
             "sig": false,
@@ -3758,9 +3758,9 @@
           {
             "k": "finish",
             "label": "결정력",
-            "v": "41%",
+            "v": "42%",
             "avg": "47%",
-            "z": -0.82,
+            "z": -0.81,
             "win": "48%",
             "lose": "32%",
             "sig": false,
@@ -3776,7 +3776,7 @@
             "label": "띄우는 패스 비율",
             "v": "0.2%",
             "avg": "1.3%",
-            "z": -1.22,
+            "z": -1.23,
             "win": "0.3%",
             "lose": "0.2%",
             "sig": true,
@@ -3805,7 +3805,7 @@
             "label": "블락 시도",
             "v": "3.4",
             "avg": "4.3",
-            "z": -1.11,
+            "z": -1.1,
             "win": "3.1",
             "lose": "3.6",
             "sig": false,
@@ -5293,7 +5293,7 @@
         "nick": "휴민트",
         "comebacks": 64,
         "lateWinners": 43,
-        "games": 412
+        "games": 413
       },
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -5316,7 +5316,7 @@
         "nick": "휴민트",
         "comebacks": 64,
         "lateWinners": 43,
-        "games": 412
+        "games": 413
       },
       {
         "ouid": "f8744e3b6044a3e44de9764d3d3ef81c",
