@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:09:26.909Z",
+  "updated": "2026-12-11T08:08:26.230Z",
   "baselineUpdated": "2026-11-30T00:44:13.712Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -695,22 +695,21 @@
     "2dd2edb174f63716078ffc324199edd1": {
       "games": 50,
       "style": {
-        "name": "신중한 저격수",
-        "line": "아껴 쏘는 만큼 골문 안으로",
+        "name": "정면 승부사",
+        "line": "각 없는 슈팅은 안 쏜다, 골문 정면만",
         "basis": [
-          "shots-",
-          "effRate+"
+          "wideShot-"
         ]
       },
       "highs": [
         {
-          "k": "effRate",
-          "label": "유효슈팅 비율",
+          "k": "finesse",
+          "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.874,
-          "avg": 0.795,
-          "z": 1.42,
-          "key": true
+          "v": 0.51,
+          "avg": 0.332,
+          "z": 1.51,
+          "key": false
         },
         {
           "k": "throughRatio",
@@ -722,12 +721,12 @@
           "key": false
         },
         {
-          "k": "finesse",
-          "label": "감아차기 비율",
-          "unit": "%",
-          "v": 0.492,
-          "avg": 0.332,
-          "z": 1.37,
+          "k": "ga",
+          "label": "경기당 실점",
+          "unit": "",
+          "v": 3.22,
+          "avg": 2.533,
+          "z": 1.25,
           "key": false
         }
       ],
@@ -736,27 +735,27 @@
           "k": "wideShot",
           "label": "측면 각도 슈팅",
           "unit": "%",
-          "v": 0.171,
+          "v": 0.179,
           "avg": 0.297,
-          "z": -1.79,
-          "key": false
+          "z": -1.67,
+          "key": true
         },
         {
           "k": "shots",
           "label": "경기당 슈팅",
           "unit": "",
-          "v": 5.24,
+          "v": 5.22,
           "avg": 6.895,
-          "z": -1.63,
-          "key": true
+          "z": -1.65,
+          "key": false
         },
         {
           "k": "corner",
           "label": "코너킥",
           "unit": "",
-          "v": 0.76,
+          "v": 0.8,
           "avg": 1.484,
-          "z": -1.58,
+          "z": -1.5,
           "key": false
         }
       ]
@@ -2154,22 +2153,22 @@
       },
       "highs": [
         {
-          "k": "tackleRate",
-          "label": "태클 성공률",
-          "unit": "%",
-          "v": 0.643,
-          "avg": 0.542,
-          "z": 1.9,
-          "key": true
-        },
-        {
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 5.6,
+          "v": 5.66,
           "avg": 4.299,
-          "z": 1.68,
+          "z": 1.76,
           "key": false
+        },
+        {
+          "k": "tackleRate",
+          "label": "태클 성공률",
+          "unit": "%",
+          "v": 0.631,
+          "avg": 0.542,
+          "z": 1.67,
+          "key": true
         },
         {
           "k": "headGoal",
@@ -2186,7 +2185,7 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 7.22,
+          "v": 7.2,
           "avg": 16.165,
           "z": -2.31,
           "key": true
@@ -2195,18 +2194,18 @@
           "k": "foul",
           "label": "파울",
           "unit": "",
-          "v": 0.6,
+          "v": 0.62,
           "avg": 1,
-          "z": -1.13,
+          "z": -1.07,
           "key": false
         },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.03,
+          "v": 0.029,
           "avg": 0.099,
-          "z": -0.91,
+          "z": -0.92,
           "key": false
         }
       ]
