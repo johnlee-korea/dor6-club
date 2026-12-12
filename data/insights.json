@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:08:33.541Z",
+  "updated": "2026-12-12T00:08:21.012Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -4547,8 +4547,40 @@
     },
     "3fb6b5444deacd8c1a0114c7d7369b78": {
       "ctrl": "gamepad",
-      "games": 240,
+      "games": 241,
       "ace": [
+        {
+          "spId": 877162895,
+          "group": "W",
+          "pos": 16,
+          "games": 13,
+          "metric": "pas",
+          "value": 19.85,
+          "base": 8.27,
+          "z": 5.12,
+          "title": {
+            "emoji": "📨",
+            "name": "패스 마스터"
+          },
+          "goals": 10,
+          "assists": 8
+        },
+        {
+          "spId": 866251854,
+          "group": "W",
+          "pos": 12,
+          "games": 15,
+          "metric": "pas",
+          "value": 18.07,
+          "base": 8.27,
+          "z": 4.33,
+          "title": {
+            "emoji": "📨",
+            "name": "패스 마스터"
+          },
+          "goals": 17,
+          "assists": 10
+        },
         {
           "spId": 877000041,
           "group": "CM",
@@ -4564,38 +4596,6 @@
           },
           "goals": 3,
           "assists": 3
-        },
-        {
-          "spId": 863210514,
-          "group": "DM",
-          "pos": 10,
-          "games": 33,
-          "metric": "pas",
-          "value": 20.03,
-          "base": 13.6,
-          "z": 1.93,
-          "title": {
-            "emoji": "🎼",
-            "name": "중원의 지휘자"
-          },
-          "goals": 1,
-          "assists": 7
-        },
-        {
-          "spId": 877162895,
-          "group": "CM",
-          "pos": 13,
-          "games": 13,
-          "metric": "pas",
-          "value": 19.77,
-          "base": 12.91,
-          "z": 1.92,
-          "title": {
-            "emoji": "🎼",
-            "name": "중원의 지휘자"
-          },
-          "goals": 10,
-          "assists": 8
         }
       ],
       "goalMins": {
@@ -4603,44 +4603,44 @@
           83,
           99,
           97,
-          123,
+          125,
           98,
           107,
           41
         ],
         "against": [
           77,
-          106,
-          93,
+          107,
+          94,
           113,
           94,
-          106,
+          107,
           30
         ]
       },
       "comebacks": 33,
       "lateWinners": 16,
       "manner": {
-        "games": 240,
+        "games": 241,
         "yellow": 7,
         "red": 4,
-        "foul": 173,
-        "score": 0.86
+        "foul": 177,
+        "score": 0.87
       },
       "guide": {
         "v": 2,
-        "games": 240,
+        "games": 241,
         "split": true,
         "minSide": 15,
         "wlMembers": 23,
-        "summary": "240경기 95승 63무 82패 (승률 40%) · 경기당 득점 2.7 · 실점 2.6. 가장 큰 무기는 패스 성공률, 가장 먼저 손볼 곳은 태클 성공률이에요.",
+        "summary": "241경기 95승 63무 83패 (승률 39%) · 경기당 득점 2.7 · 실점 2.6. 가장 큰 무기는 패스 성공률, 가장 먼저 손볼 곳은 태클 성공률이에요.",
         "strengths": [
           {
             "k": "passRate",
             "label": "패스 성공률",
             "v": "90%",
             "avg": "89%",
-            "z": 0.89,
+            "z": 0.88,
             "win": "90%",
             "lose": "91%",
             "sig": true,
@@ -4653,7 +4653,7 @@
             "label": "세트피스골",
             "v": "0.1",
             "avg": "0.1",
-            "z": 0.73,
+            "z": 0.78,
             "win": "0.2",
             "lose": "0.1",
             "sig": false,
@@ -4668,7 +4668,7 @@
             "label": "태클 성공률",
             "v": "48%",
             "avg": "54%",
-            "z": -1.08,
+            "z": -1.11,
             "win": "49%",
             "lose": "46%",
             "sig": false,
@@ -4681,7 +4681,7 @@
             "label": "결정력",
             "v": "40%",
             "avg": "47%",
-            "z": -0.96,
+            "z": -0.97,
             "win": "48%",
             "lose": "28%",
             "sig": false,
@@ -4696,7 +4696,7 @@
             "label": "띄우는 패스 비율",
             "v": "0.7%",
             "avg": "1.3%",
-            "z": -0.65,
+            "z": -0.66,
             "win": "0.9%",
             "lose": "0.5%",
             "sig": true,
@@ -4712,7 +4712,7 @@
             "label": "패스 성공률",
             "v": "90%",
             "avg": "89%",
-            "z": 0.89,
+            "z": 0.88,
             "win": "90%",
             "lose": "91%",
             "sig": true,
@@ -5021,33 +5021,33 @@
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
       "ctrl": "keyboard",
-      "games": 235,
+      "games": 236,
       "ace": [
         {
           "spId": 863216549,
           "group": "ST",
           "pos": 26,
-          "games": 14,
+          "games": 15,
           "metric": "sht",
-          "value": 3.36,
+          "value": 3.4,
           "base": 2.18,
-          "z": 1.6,
+          "z": 1.66,
           "title": {
             "emoji": "🏹",
             "name": "슈팅 머신"
           },
-          "goals": 22,
-          "assists": 10
+          "goals": 25,
+          "assists": 11
         },
         {
           "spId": 840215316,
           "group": "GK",
           "pos": 0,
-          "games": 42,
+          "games": 43,
           "metric": "sav",
-          "value": 3.93,
+          "value": 4.02,
           "base": 2.81,
-          "z": 1.38,
+          "z": 1.5,
           "title": {
             "emoji": "🧤",
             "name": "수호신"
@@ -5056,55 +5056,55 @@
           "assists": 0
         },
         {
-          "spId": 840237221,
-          "group": "FB",
-          "pos": 3,
-          "games": 42,
-          "metric": "win",
-          "value": 3.02,
-          "base": 2.55,
-          "z": 0.77,
+          "spId": 866224179,
+          "group": "ST",
+          "pos": 26,
+          "games": 28,
+          "metric": "pas",
+          "value": 13.21,
+          "base": 11.37,
+          "z": 0.67,
           "title": null,
-          "goals": 1,
-          "assists": 1
+          "goals": 35,
+          "assists": 14
         }
       ],
       "goalMins": {
         "for": [
-          91,
+          92,
           112,
-          98,
-          133,
-          91,
           99,
-          46
+          133,
+          92,
+          99,
+          47
         ],
         "against": [
           96,
-          101,
+          102,
           108,
-          137,
-          134,
-          109,
+          138,
+          135,
+          110,
           35
         ]
       },
       "comebacks": 28,
       "lateWinners": 19,
       "manner": {
-        "games": 235,
+        "games": 236,
         "yellow": 4,
         "red": 1,
-        "foul": 121,
+        "foul": 122,
         "score": 0.58
       },
       "guide": {
         "v": 2,
-        "games": 235,
+        "games": 236,
         "split": true,
         "minSide": 15,
         "wlMembers": 23,
-        "summary": "235경기 88승 40무 107패 (승률 37%) · 경기당 득점 2.9 · 실점 3.1. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 경기당 실점이에요.",
+        "summary": "236경기 88승 41무 107패 (승률 37%) · 경기당 득점 2.9 · 실점 3.1. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 경기당 실점이에요.",
         "strengths": [
           {
             "k": "tackleRate",
@@ -5124,7 +5124,7 @@
             "label": "세트피스골",
             "v": "0.1",
             "avg": "0.1",
-            "z": 0.56,
+            "z": 0.55,
             "win": "0.1",
             "lose": "0.1",
             "sig": false,
@@ -5154,7 +5154,7 @@
             "label": "블락 시도",
             "v": "5.3",
             "avg": "4.3",
-            "z": 1.27,
+            "z": 1.25,
             "win": "5.7",
             "lose": "4.8",
             "sig": true,
@@ -5168,7 +5168,7 @@
             "label": "코너킥",
             "v": "1.4",
             "avg": "1.5",
-            "z": -0.12,
+            "z": -0.09,
             "win": "1.7",
             "lose": "1.2",
             "sig": true,
@@ -5182,7 +5182,7 @@
             "label": "점유율",
             "v": "49%",
             "avg": "51%",
-            "z": -0.38,
+            "z": -0.39,
             "win": "51%",
             "lose": "48%",
             "sig": true,
@@ -5209,7 +5209,7 @@
           }
         ],
         "time": [
-          "득점이 46-60분에 가장 많아요 (득점 624골 중 133골, 21%).",
+          "득점이 46-60분에 가장 많아요 (득점 627골 중 133골, 21%).",
           "역전승 28번 · 80분 이후 결승골(극장골) 19번."
         ]
       }
@@ -5243,7 +5243,7 @@
         "nick": "채온",
         "spId": 867009676,
         "goals": 150,
-        "games": 152
+        "games": 153
       },
       {
         "ouid": "c4d139e665756377869b9a9dfc998e6b",
@@ -5286,8 +5286,8 @@
         "ouid": "3fb6b5444deacd8c1a0114c7d7369b78",
         "nick": "채온",
         "spId": 867009676,
-        "assists": 84,
-        "games": 152
+        "assists": 85,
+        "games": 153
       }
     ],
     "comebackKing": [
@@ -5340,10 +5340,10 @@
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
         "nick": "찬빛",
-        "games": 235,
+        "games": 236,
         "yellow": 4,
         "red": 1,
-        "foul": 121,
+        "foul": 122,
         "score": 0.58
       },
       {
@@ -5396,6 +5396,22 @@
     ],
     "specialists": [
       {
+        "ouid": "3fb6b5444deacd8c1a0114c7d7369b78",
+        "nick": "채온",
+        "spId": 877162895,
+        "group": "W",
+        "pos": 16,
+        "games": 13,
+        "metric": "pas",
+        "value": 19.85,
+        "base": 8.27,
+        "z": 5.12,
+        "title": {
+          "emoji": "📨",
+          "name": "패스 마스터"
+        }
+      },
+      {
         "ouid": "980d209770b51f1cc39d22e82cb2d01c",
         "nick": "FaceID",
         "spId": 868214098,
@@ -5409,6 +5425,22 @@
         "title": {
           "emoji": "🧹",
           "name": "진공청소기"
+        }
+      },
+      {
+        "ouid": "3fb6b5444deacd8c1a0114c7d7369b78",
+        "nick": "채온",
+        "spId": 866251854,
+        "group": "W",
+        "pos": 12,
+        "games": 15,
+        "metric": "pas",
+        "value": 18.07,
+        "base": 8.27,
+        "z": 4.33,
+        "title": {
+          "emoji": "📨",
+          "name": "패스 마스터"
         }
       },
       {
@@ -5441,38 +5473,6 @@
         "title": {
           "emoji": "🏹",
           "name": "슈팅 머신"
-        }
-      },
-      {
-        "ouid": "40e7eb538cbc1bf73403ace3a75e403b",
-        "nick": "사이다엔박카스",
-        "spId": 848240716,
-        "group": "FB",
-        "pos": 7,
-        "games": 5,
-        "metric": "int",
-        "value": 2.6,
-        "base": 1.08,
-        "z": 3.65,
-        "title": {
-          "emoji": "🦅",
-          "name": "볼 사냥꾼"
-        }
-      },
-      {
-        "ouid": "f3804c4f7f55e85ed62f2732aa40eb33",
-        "nick": "문선생",
-        "spId": 878237034,
-        "group": "ST",
-        "pos": 26,
-        "games": 13,
-        "metric": "pas",
-        "value": 21.23,
-        "base": 11.37,
-        "z": 3.59,
-        "title": {
-          "emoji": "📨",
-          "name": "패스 마스터"
         }
       }
     ]
