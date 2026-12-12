@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:08:55.676Z",
+  "updated": "2026-12-12T22:09:19.583Z",
   "baselineUpdated": "2026-11-30T00:44:13.712Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -2162,28 +2162,28 @@
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 5.56,
+          "v": 5.58,
           "avg": 4.299,
-          "z": 1.63,
+          "z": 1.66,
+          "key": false
+        },
+        {
+          "k": "headGoal",
+          "label": "헤더골 비율",
+          "unit": "%",
+          "v": 0.196,
+          "avg": 0.079,
+          "z": 1.35,
           "key": false
         },
         {
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.61,
+          "v": 0.612,
           "avg": 0.542,
-          "z": 1.29,
+          "z": 1.33,
           "key": true
-        },
-        {
-          "k": "headGoal",
-          "label": "헤더골 비율",
-          "unit": "%",
-          "v": 0.19,
-          "avg": 0.079,
-          "z": 1.28,
-          "key": false
         }
       ],
       "lows": [
@@ -2191,27 +2191,27 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 6.88,
+          "v": 6.76,
           "avg": 16.165,
-          "z": -2.4,
+          "z": -2.43,
           "key": true
         },
         {
           "k": "foul",
           "label": "파울",
           "unit": "",
-          "v": 0.56,
+          "v": 0.52,
           "avg": 1,
-          "z": -1.24,
+          "z": -1.36,
           "key": false
         },
         {
-          "k": "longShot",
-          "label": "중거리 슈팅 비율",
+          "k": "lobRatio",
+          "label": "띄우는 패스 비율",
           "unit": "%",
-          "v": 0.101,
-          "avg": 0.178,
-          "z": -1.06,
+          "v": 0.004,
+          "avg": 0.013,
+          "z": -1.02,
           "key": false
         }
       ]
