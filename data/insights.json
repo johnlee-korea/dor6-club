@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:08:28.548Z",
+  "updated": "2026-12-13T18:08:26.992Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -1008,36 +1008,36 @@
     },
     "315d8d350dabea2c99cb2e49af2f1603": {
       "ctrl": "keyboard",
-      "games": 43,
+      "games": 45,
       "ace": [
+        {
+          "spId": 836231281,
+          "group": "FB",
+          "pos": 3,
+          "games": 16,
+          "metric": "win",
+          "value": 3.31,
+          "base": 2.55,
+          "z": 1.24,
+          "title": {
+            "emoji": "🥷",
+            "name": "볼 탈취왕"
+          },
+          "goals": 0,
+          "assists": 3
+        },
         {
           "spId": 863204935,
           "group": "GK",
           "pos": 0,
-          "games": 14,
-          "metric": "sav",
-          "value": 3.86,
-          "base": 2.81,
-          "z": 1.29,
+          "games": 16,
+          "metric": "rt",
+          "value": 6.71,
+          "base": 6.25,
+          "z": 1.23,
           "title": {
-            "emoji": "🧤",
-            "name": "수호신"
-          },
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "spId": 848232756,
-          "group": "CB",
-          "pos": 4,
-          "games": 14,
-          "metric": "drb",
-          "value": 3.5,
-          "base": 2.58,
-          "z": 1.08,
-          "title": {
-            "emoji": "🚜",
-            "name": "전진하는 수비수"
+            "emoji": "⭐",
+            "name": "믿을맨"
           },
           "goals": 0,
           "assists": 0
@@ -1046,15 +1046,12 @@
           "spId": 878236015,
           "group": "AM",
           "pos": 18,
-          "games": 14,
+          "games": 16,
           "metric": "drb",
-          "value": 12.5,
+          "value": 12.13,
           "base": 8.82,
-          "z": 1.06,
-          "title": {
-            "emoji": "🪄",
-            "name": "드리블 마법사"
-          },
+          "z": 0.95,
+          "title": null,
           "goals": 6,
           "assists": 7
         }
@@ -1062,46 +1059,46 @@
       "goalMins": {
         "for": [
           12,
-          16,
+          17,
           15,
           24,
           18,
           16,
-          3
+          4
         ],
         "against": [
           11,
           12,
           12,
           13,
-          18,
-          12,
+          19,
+          13,
           7
         ]
       },
       "comebacks": 8,
       "lateWinners": 2,
       "manner": {
-        "games": 43,
+        "games": 45,
         "yellow": 0,
         "red": 0,
-        "foul": 32,
-        "score": 0.74
+        "foul": 33,
+        "score": 0.73
       },
       "guide": {
         "v": 2,
-        "games": 43,
+        "games": 45,
         "split": false,
         "minSide": 15,
         "wlMembers": 23,
-        "summary": "43경기 19승 10무 14패 (승률 44%) · 경기당 득점 2.4 · 실점 2.0. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 결정력이에요.",
+        "summary": "45경기 19승 12무 14패 (승률 42%) · 경기당 득점 2.4 · 실점 1.9. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 결정력이에요.",
         "strengths": [
           {
             "k": "tackleRate",
             "label": "태클 성공률",
             "v": "70%",
             "avg": "54%",
-            "z": 3.02,
+            "z": 3.03,
             "win": null,
             "lose": null,
             "sig": false,
@@ -1112,9 +1109,9 @@
           {
             "k": "ga",
             "label": "경기당 실점",
-            "v": "2.0",
+            "v": "1.9",
             "avg": "2.5",
-            "z": -1.01,
+            "z": -1.09,
             "win": null,
             "lose": null,
             "sig": false,
@@ -1125,9 +1122,9 @@
           {
             "k": "offside",
             "label": "오프사이드",
-            "v": "0.3",
+            "v": "0.4",
             "avg": "0.5",
-            "z": -0.64,
+            "z": -0.62,
             "win": null,
             "lose": null,
             "sig": false,
@@ -1142,7 +1139,7 @@
             "label": "결정력",
             "v": "40%",
             "avg": "47%",
-            "z": -0.95,
+            "z": -1.02,
             "win": null,
             "lose": null,
             "sig": false,
@@ -1159,7 +1156,7 @@
             "label": "스루패스 비율",
             "v": "30%",
             "avg": "14%",
-            "z": 3.33,
+            "z": 3.27,
             "win": null,
             "lose": null,
             "sig": false,
@@ -1172,7 +1169,7 @@
             "label": "태클 시도",
             "v": "8.2",
             "avg": "16.2",
-            "z": -2.05,
+            "z": -2.07,
             "win": null,
             "lose": null,
             "sig": false,
@@ -1182,8 +1179,8 @@
           }
         ],
         "time": [
-          "실점이 61-75분에 가장 많아요 (실점 78골 중 18골, 23%).",
-          "득점이 46-60분에 가장 많아요 (득점 101골 중 24골, 24%).",
+          "실점이 61-75분에 가장 많아요 (실점 80골 중 19골, 24%).",
+          "득점이 46-60분에 가장 많아요 (득점 102골 중 24골, 24%).",
           "역전승 8번 · 80분 이후 결승골(극장골) 2번."
         ]
       }
