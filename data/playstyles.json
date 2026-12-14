@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:08:53.363Z",
+  "updated": "2026-12-14T22:08:44.388Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -2012,11 +2012,11 @@
     "3fb6b5444deacd8c1a0114c7d7369b78": {
       "games": 50,
       "style": {
-        "name": "티키타카 장인",
-        "line": "공은 내 거, 패스는 정확, 상대는 구경꾼",
+        "name": "헛 드리블",
+        "line": "화려한 드리블, 조용한 스코어",
         "basis": [
-          "poss+",
-          "passRate+"
+          "dribble+",
+          "gf-"
         ]
       },
       "highs": [
@@ -2027,25 +2027,25 @@
           "v": 0.912,
           "avg": 0.89,
           "z": 1.2,
-          "key": true
+          "key": false
         },
         {
           "k": "dribble",
           "label": "경기당 드리블",
           "unit": "",
-          "v": 87.64,
+          "v": 87.56,
           "avg": 78.402,
-          "z": 1,
-          "key": false
+          "z": 0.99,
+          "key": true
         },
         {
-          "k": "poss",
-          "label": "점유율",
-          "unit": "avg%",
-          "v": 53.22,
-          "avg": 50.544,
+          "k": "throughRatio",
+          "label": "스루패스 비율",
+          "unit": "%",
+          "v": 0.176,
+          "avg": 0.133,
           "z": 0.93,
-          "key": true
+          "key": false
         }
       ],
       "lows": [
@@ -2053,27 +2053,27 @@
           "k": "gf",
           "label": "경기당 득점",
           "unit": "",
-          "v": 2.44,
+          "v": 2.4,
           "avg": 3.193,
-          "z": -1.32,
-          "key": false
+          "z": -1.39,
+          "key": true
         },
         {
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.486,
+          "v": 0.48,
           "avg": 0.547,
-          "z": -1.15,
+          "z": -1.25,
           "key": false
         },
         {
           "k": "finish",
           "label": "결정력",
           "unit": "%",
-          "v": 0.405,
+          "v": 0.399,
           "avg": 0.481,
-          "z": -1.14,
+          "z": -1.24,
           "key": false
         }
       ]
@@ -2162,27 +2162,27 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.662,
+          "v": 0.663,
           "avg": 0.547,
-          "z": 2.16,
+          "z": 2.18,
           "key": true
         },
         {
           "k": "headGoal",
           "label": "헤더골 비율",
           "unit": "%",
-          "v": 0.252,
+          "v": 0.261,
           "avg": 0.084,
-          "z": 1.8,
+          "z": 1.9,
           "key": false
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.341,
+          "v": 0.339,
           "avg": 0.176,
-          "z": 1.61,
+          "z": 1.58,
           "key": false
         }
       ],
@@ -2191,9 +2191,9 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 6.16,
+          "v": 6.18,
           "avg": 16.122,
-          "z": -2.5,
+          "z": -2.49,
           "key": true
         },
         {
@@ -2211,7 +2211,7 @@
           "unit": "%",
           "v": 0.002,
           "avg": 0.013,
-          "z": -1.18,
+          "z": -1.2,
           "key": false
         }
       ]
