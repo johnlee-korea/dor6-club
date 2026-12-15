@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:08:16.681Z",
+  "updated": "2026-12-15T04:09:05.507Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -3830,112 +3830,98 @@
     },
     "9052276188238316b9fc057307e0d58c": {
       "ctrl": "gamepad",
-      "games": 440,
+      "games": 445,
       "ace": [
         {
           "spId": 877005471,
           "group": "AM",
           "pos": 18,
-          "games": 41,
-          "metric": "drb",
-          "value": 13.17,
-          "base": 9.38,
-          "z": 1.19,
+          "games": 46,
+          "metric": "ast",
+          "value": 0.93,
+          "base": 0.57,
+          "z": 1.31,
           "title": {
-            "emoji": "🪄",
-            "name": "드리블 마법사"
+            "emoji": "🎯",
+            "name": "킬패스 장인"
           },
-          "goals": 40,
-          "assists": 38
+          "goals": 44,
+          "assists": 44
         },
         {
           "spId": 861013743,
           "group": "DM",
           "pos": 9,
-          "games": 127,
+          "games": 132,
           "metric": "int",
-          "value": 1.21,
+          "value": 1.2,
           "base": 0.85,
-          "z": 1.02,
+          "z": 1,
           "title": {
             "emoji": "🧹",
             "name": "진공청소기"
           },
           "goals": 18,
-          "assists": 28
+          "assists": 29
         },
         {
           "spId": 861005419,
           "group": "ST",
           "pos": 25,
-          "games": 62,
+          "games": 67,
           "metric": "gol",
-          "value": 1.56,
+          "value": 1.6,
           "base": 1.15,
-          "z": 0.89,
+          "z": 0.96,
           "title": null,
-          "goals": 97,
-          "assists": 27
+          "goals": 107,
+          "assists": 31
         }
       ],
       "goalMins": {
         "for": [
-          143,
-          182,
-          198,
-          220,
-          210,
+          146,
+          185,
+          205,
+          223,
+          211,
           207,
           72
         ],
         "against": [
           137,
-          155,
-          156,
+          158,
+          161,
           201,
-          164,
-          171,
-          45
+          166,
+          177,
+          46
         ]
       },
-      "comebacks": 69,
+      "comebacks": 70,
       "lateWinners": 45,
       "manner": {
-        "games": 440,
+        "games": 445,
         "yellow": 12,
         "red": 2,
-        "foul": 411,
+        "foul": 418,
         "score": 1.03
       },
       "guide": {
         "v": 2,
-        "games": 440,
+        "games": 445,
         "split": true,
         "minSide": 15,
         "wlMembers": 23,
-        "summary": "440경기 194승 101무 145패 (승률 44%) · 경기당 득점 2.8 · 실점 2.3. 가장 큰 무기는 경기당 실점, 가장 먼저 손볼 곳은 오프사이드예요.",
-        "strengths": [
-          {
-            "k": "ga",
-            "label": "경기당 실점",
-            "v": "2.3",
-            "avg": "2.6",
-            "z": -0.51,
-            "win": "1.7",
-            "lose": "3.2",
-            "sig": false,
-            "cw": "1.7",
-            "cl": "3.4",
-            "text": "실점이 적어요. 수비 운영이 안정적이에요."
-          }
-        ],
+        "summary": "445경기 196승 103무 146패 (승률 44%) · 경기당 득점 2.8 · 실점 2.4. 가장 먼저 손볼 곳은 오프사이드예요.",
+        "strengths": [],
         "weaknesses": [
           {
             "k": "offside",
             "label": "오프사이드",
             "v": "0.7",
             "avg": "0.5",
-            "z": 1.16,
+            "z": 1.15,
             "win": "0.7",
             "lose": "0.7",
             "sig": false,
@@ -3948,7 +3934,7 @@
             "label": "결정력",
             "v": "42%",
             "avg": "48%",
-            "z": -0.9,
+            "z": -0.88,
             "win": "48%",
             "lose": "32%",
             "sig": false,
@@ -3980,7 +3966,7 @@
             "label": "짧은 패스 비율",
             "v": "56%",
             "avg": "70%",
-            "z": -1.79,
+            "z": -1.78,
             "win": "57%",
             "lose": "55%",
             "sig": false,
@@ -3993,7 +3979,7 @@
             "label": "발리 비율",
             "v": "12%",
             "avg": "6.3%",
-            "z": 1.15,
+            "z": 1.13,
             "win": "13%",
             "lose": "12%",
             "sig": false,
@@ -4003,7 +3989,7 @@
           }
         ],
         "time": [
-          "역전승 69번 · 80분 이후 결승골(극장골) 45번."
+          "역전승 70번 · 80분 이후 결승골(극장골) 45번."
         ]
       }
     },
@@ -5174,17 +5160,17 @@
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
       "ctrl": "keyboard",
-      "games": 265,
+      "games": 267,
       "ace": [
         {
           "spId": 840215316,
           "group": "GK",
           "pos": 0,
-          "games": 72,
+          "games": 74,
           "metric": "sav",
-          "value": 4.19,
+          "value": 4.15,
           "base": 2.89,
-          "z": 1.81,
+          "z": 1.75,
           "title": {
             "emoji": "🧤",
             "name": "수호신"
@@ -5196,11 +5182,11 @@
           "spId": 863216549,
           "group": "ST",
           "pos": 26,
-          "games": 44,
+          "games": 46,
           "metric": "sht",
-          "value": 3.02,
+          "value": 3,
           "base": 2.13,
-          "z": 1.2,
+          "z": 1.17,
           "title": {
             "emoji": "🏹",
             "name": "슈팅 머신"
@@ -5209,62 +5195,62 @@
           "assists": 24
         },
         {
-          "spId": 840237221,
-          "group": "FB",
-          "pos": 3,
-          "games": 72,
+          "spId": 851262402,
+          "group": "CB",
+          "pos": 6,
+          "games": 74,
           "metric": "win",
-          "value": 2.9,
-          "base": 2.48,
-          "z": 0.69,
+          "value": 3.01,
+          "base": 2.58,
+          "z": 0.73,
           "title": null,
-          "goals": 1,
-          "assists": 1
+          "goals": 0,
+          "assists": 0
         }
       ],
       "goalMins": {
         "for": [
-          98,
+          99,
           127,
           113,
-          141,
-          106,
+          142,
+          107,
           113,
           49
         ],
         "against": [
-          105,
+          107,
           116,
-          123,
-          155,
-          148,
-          125,
+          124,
+          157,
+          151,
+          126,
           41
         ]
       },
       "comebacks": 33,
       "lateWinners": 20,
       "manner": {
-        "games": 265,
+        "games": 267,
         "yellow": 4,
         "red": 1,
         "foul": 133,
-        "score": 0.56
+        "score": 0.55
       },
       "guide": {
         "v": 2,
-        "games": 265,
+        "games": 267,
         "split": true,
         "minSide": 15,
         "wlMembers": 23,
-        "summary": "265경기 97승 46무 122패 (승률 37%) · 경기당 득점 2.8 · 실점 3.1. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 경기당 실점이에요.",
+        "summary": "267경기 97승 46무 124패 (승률 36%) · 경기당 득점 2.8 · 실점 3.1. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 경기당 실점이에요.",
         "strengths": [
           {
             "k": "tackleRate",
             "label": "태클 성공률",
             "v": "66%",
             "avg": "55%",
-            "z": 2.13,
+            "z": 2.12,
             "win": "67%",
             "lose": "64%",
             "sig": false,
@@ -5279,7 +5265,7 @@
             "label": "경기당 실점",
             "v": "3.1",
             "avg": "2.6",
-            "z": 0.79,
+            "z": 0.81,
             "win": "2.0",
             "lose": "4.0",
             "sig": false,
@@ -5292,7 +5278,7 @@
             "label": "오프사이드",
             "v": "0.6",
             "avg": "0.5",
-            "z": 0.53,
+            "z": 0.54,
             "win": "0.7",
             "lose": "0.5",
             "sig": false,
@@ -5307,7 +5293,7 @@
             "label": "블락 시도",
             "v": "5.3",
             "avg": "4.3",
-            "z": 1.13,
+            "z": 1.11,
             "win": "5.7",
             "lose": "4.9",
             "sig": true,
@@ -5321,7 +5307,7 @@
             "label": "띄우는 패스 비율",
             "v": "0.6%",
             "avg": "1.3%",
-            "z": -0.74,
+            "z": -0.75,
             "win": "0.9%",
             "lose": "0.4%",
             "sig": true,
@@ -5352,7 +5338,7 @@
             "label": "태클 시도",
             "v": "6.8",
             "avg": "16.1",
-            "z": -2.34,
+            "z": -2.35,
             "win": "6.9",
             "lose": "6.6",
             "sig": false,
@@ -5446,9 +5432,9 @@
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "comebacks": 69,
+        "comebacks": 70,
         "lateWinners": 45,
-        "games": 440
+        "games": 445
       },
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -5469,9 +5455,9 @@
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "comebacks": 69,
+        "comebacks": 70,
         "lateWinners": 45,
-        "games": 440
+        "games": 445
       },
       {
         "ouid": "f8744e3b6044a3e44de9764d3d3ef81c",
@@ -5492,11 +5478,11 @@
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
         "nick": "찬빛",
-        "games": 265,
+        "games": 267,
         "yellow": 4,
         "red": 1,
         "foul": 133,
-        "score": 0.56
+        "score": 0.55
       },
       {
         "ouid": "0c8289526c449f2aa5ad15b6bee772dc",
