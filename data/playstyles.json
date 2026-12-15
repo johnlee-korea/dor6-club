@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:10:18.262Z",
+  "updated": "2026-12-15T22:08:30.862Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1322,11 +1322,10 @@
     "b80a06acac01ad21b0aa609c2699d58b": {
       "games": 50,
       "style": {
-        "name": "투박한 타깃맨",
-        "line": "감아차기는 모른다, 머리로 들이받는다",
+        "name": "태클 광전사",
+        "line": "보이면 일단 발부터 넣는다",
         "basis": [
-          "headShot+",
-          "finesse-"
+          "tackleTry+"
         ]
       },
       "highs": [
@@ -1334,28 +1333,28 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 22.54,
+          "v": 22.36,
           "avg": 16.122,
-          "z": 1.61,
-          "key": false
+          "z": 1.56,
+          "key": true
         },
         {
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.146,
+          "v": 0.132,
           "avg": 0.063,
-          "z": 1.55,
+          "z": 1.29,
           "key": false
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.295,
+          "v": 0.273,
           "avg": 0.176,
-          "z": 1.16,
-          "key": true
+          "z": 0.94,
+          "key": false
         }
       ],
       "lows": [
@@ -1363,28 +1362,28 @@
           "k": "effRate",
           "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.73,
+          "v": 0.741,
           "avg": 0.797,
-          "z": -1.38,
+          "z": -1.16,
           "key": false
         },
         {
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 3.48,
+          "v": 3.44,
           "avg": 4.337,
-          "z": -1,
+          "z": -1.05,
           "key": false
         },
         {
-          "k": "finesse",
-          "label": "감아차기 비율",
+          "k": "longGoal",
+          "label": "중거리골 비율",
           "unit": "%",
-          "v": 0.23,
-          "avg": 0.33,
-          "z": -0.85,
-          "key": true
+          "v": 0.04,
+          "avg": 0.095,
+          "z": -0.84,
+          "key": false
         }
       ]
     },
