@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:08:28.021Z",
+  "updated": "2026-12-16T12:08:38.858Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1182,11 +1182,10 @@
     "f8744e3b6044a3e44de9764d3d3ef81c": {
       "games": 50,
       "style": {
-        "name": "원터치 발리",
-        "line": "잡을 시간이 어딨어, 바로 발리",
+        "name": "논스톱 발리러",
+        "line": "떨어지는 공은 무조건 논스톱",
         "basis": [
-          "volley+",
-          "dribble-"
+          "volley+"
         ]
       },
       "highs": [
@@ -1194,31 +1193,40 @@
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.147,
+          "v": 0.151,
           "avg": 0.063,
-          "z": 1.58,
+          "z": 1.64,
           "key": true
         },
         {
           "k": "ga",
           "label": "경기당 실점",
           "unit": "",
-          "v": 3.48,
+          "v": 3.5,
           "avg": 2.623,
-          "z": 1.52,
+          "z": 1.56,
           "key": false
         },
         {
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.791,
+          "v": 0.788,
           "avg": 0.699,
-          "z": 1.19,
+          "z": 1.16,
           "key": false
         }
       ],
       "lows": [
+        {
+          "k": "finesse",
+          "label": "감아차기 비율",
+          "unit": "%",
+          "v": 0.171,
+          "avg": 0.33,
+          "z": -1.36,
+          "key": false
+        },
         {
           "k": "offside",
           "label": "오프사이드",
@@ -1229,22 +1237,13 @@
           "key": false
         },
         {
-          "k": "finesse",
-          "label": "감아차기 비율",
-          "unit": "%",
-          "v": 0.195,
-          "avg": 0.33,
-          "z": -1.15,
-          "key": false
-        },
-        {
-          "k": "dribble",
-          "label": "경기당 드리블",
+          "k": "setGoal",
+          "label": "세트피스골",
           "unit": "",
-          "v": 70.64,
-          "avg": 78.402,
-          "z": -0.84,
-          "key": true
+          "v": 0.02,
+          "avg": 0.103,
+          "z": -0.88,
+          "key": false
         }
       ]
     },
