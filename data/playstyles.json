@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:08:23.750Z",
+  "updated": "2026-12-17T13:50:05.220Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1133,38 +1133,38 @@
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.147,
+          "v": 0.14,
           "avg": 0.063,
-          "z": 1.57,
+          "z": 1.44,
           "key": true
         },
         {
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.782,
+          "v": 0.777,
           "avg": 0.699,
-          "z": 1.07,
+          "z": 1,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "offside",
-          "label": "오프사이드",
-          "unit": "",
-          "v": 0.2,
-          "avg": 0.465,
-          "z": -1.28,
-          "key": false
-        },
-        {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.181,
+          "v": 0.184,
           "avg": 0.33,
-          "z": -1.27,
+          "z": -1.24,
+          "key": false
+        },
+        {
+          "k": "offside",
+          "label": "오프사이드",
+          "unit": "",
+          "v": 0.28,
+          "avg": 0.465,
+          "z": -0.89,
           "key": false
         },
         {
