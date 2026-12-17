@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:09:08.723Z",
+  "updated": "2026-12-17T04:07:56.343Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1039,75 +1039,6 @@
         }
       ]
     },
-    "001221eab7f2c49f8571511731cc2573": {
-      "games": 50,
-      "style": {
-        "name": "역습 대포",
-        "line": "공은 넘겨주고, 뺏으면 롱패스로 한 번에",
-        "basis": [
-          "poss-",
-          "longRatio+"
-        ]
-      },
-      "highs": [
-        {
-          "k": "longRatio",
-          "label": "롱패스 비율",
-          "unit": "%",
-          "v": 0.082,
-          "avg": 0.047,
-          "z": 1.51,
-          "key": true
-        },
-        {
-          "k": "tackleRate",
-          "label": "태클 성공률",
-          "unit": "%",
-          "v": 0.627,
-          "avg": 0.547,
-          "z": 1.49,
-          "key": false
-        },
-        {
-          "k": "lowShot",
-          "label": "땅볼 슈팅 비율",
-          "unit": "%",
-          "v": 0.221,
-          "avg": 0.117,
-          "z": 1.25,
-          "key": false
-        }
-      ],
-      "lows": [
-        {
-          "k": "effRate",
-          "label": "유효슈팅 비율",
-          "unit": "%",
-          "v": 0.698,
-          "avg": 0.797,
-          "z": -2.03,
-          "key": false
-        },
-        {
-          "k": "finish",
-          "label": "결정력",
-          "unit": "%",
-          "v": 0.35,
-          "avg": 0.481,
-          "z": -1.97,
-          "key": false
-        },
-        {
-          "k": "poss",
-          "label": "점유율",
-          "unit": "avg%",
-          "v": 45.96,
-          "avg": 50.544,
-          "z": -1.59,
-          "key": true
-        }
-      ]
-    },
     "8d32fed0280eb81bcf6bed6405a278d3": {
       "games": 50,
       "style": {
@@ -1934,75 +1865,6 @@
           "v": 46.5,
           "avg": 50.544,
           "z": -1.4,
-          "key": false
-        }
-      ]
-    },
-    "86f3d0f045dea76d5db1c114d38c8c0d": {
-      "games": 50,
-      "style": {
-        "name": "한 방 태클러",
-        "line": "태클은 가끔, 하면 무조건 뺏는다",
-        "basis": [
-          "tackleRate+",
-          "tackleTry-"
-        ]
-      },
-      "highs": [
-        {
-          "k": "tackleRate",
-          "label": "태클 성공률",
-          "unit": "%",
-          "v": 0.691,
-          "avg": 0.547,
-          "z": 2.69,
-          "key": true
-        },
-        {
-          "k": "volley",
-          "label": "발리 비율",
-          "unit": "%",
-          "v": 0.194,
-          "avg": 0.063,
-          "z": 2.45,
-          "key": false
-        },
-        {
-          "k": "longRatio",
-          "label": "롱패스 비율",
-          "unit": "%",
-          "v": 0.072,
-          "avg": 0.047,
-          "z": 1.08,
-          "key": false
-        }
-      ],
-      "lows": [
-        {
-          "k": "tackleTry",
-          "label": "태클 시도",
-          "unit": "",
-          "v": 5.56,
-          "avg": 16.122,
-          "z": -2.65,
-          "key": true
-        },
-        {
-          "k": "lobRatio",
-          "label": "띄우는 패스 비율",
-          "unit": "%",
-          "v": 0.001,
-          "avg": 0.013,
-          "z": -1.34,
-          "key": false
-        },
-        {
-          "k": "gf",
-          "label": "경기당 득점",
-          "unit": "",
-          "v": 2.46,
-          "avg": 3.193,
-          "z": -1.28,
           "key": false
         }
       ]
