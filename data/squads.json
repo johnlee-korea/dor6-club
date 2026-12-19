@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T14:09:34.924Z",
+  "updated": "2026-12-19T16:08:36.573Z",
   "squads": {
     "82c59dce895a829f78a8e10c10122249": {
-      "matchId": "6b25dc10dc4f0028dc0a0cab",
-      "matchDate": "2026-12-19T01:31:52",
+      "matchId": "6b26900f5e65bba6ef3ddbba",
+      "matchDate": "2026-12-19T14:23:43",
       "matchType": 50,
-      "result": "draw",
-      "goalFor": 3,
-      "goalAgainst": 3,
-      "opponentNick": "super뚱맨",
+      "result": "lose",
+      "goalFor": 5,
+      "goalAgainst": 0,
+      "opponentNick": null,
       "lineup": [
         {
           "spId": 881001625,
@@ -103,17 +103,22 @@
       ]
     },
     "f3804c4f7f55e85ed62f2732aa40eb33": {
-      "matchId": "6b25e12d7b5a03147de03463",
-      "matchDate": "2026-12-19T01:53:43",
+      "matchId": "6b269467e8f41f2fdcae8470",
+      "matchDate": "2026-12-19T14:35:00",
       "matchType": 60,
       "result": "win",
-      "goalFor": 3,
+      "goalFor": 2,
       "goalAgainst": 0,
-      "opponentNick": "도니Cross",
+      "opponentNick": "seul",
       "lineup": [
         {
           "spId": 878216816,
           "spPosition": 28,
+          "spGrade": 11
+        },
+        {
+          "spId": 878229266,
+          "spPosition": 4,
           "spGrade": 11
         },
         {
@@ -143,7 +148,7 @@
         },
         {
           "spId": 878243133,
-          "spPosition": 3,
+          "spPosition": 28,
           "spGrade": 11
         },
         {
@@ -177,11 +182,6 @@
           "spGrade": 11
         },
         {
-          "spId": 878261264,
-          "spPosition": 4,
-          "spGrade": 11
-        },
-        {
           "spId": 878261299,
           "spPosition": 13,
           "spGrade": 11
@@ -198,19 +198,19 @@
         },
         {
           "spId": 878266400,
-          "spPosition": 28,
+          "spPosition": 3,
           "spGrade": 11
         }
       ]
     },
     "ec6b3d922b94994ccd28de27367cf479": {
-      "matchId": "6b267cec7fffda5f01e3edcc",
-      "matchDate": "2026-12-19T12:59:05",
+      "matchId": "6b268097cec4d6a6f109ea26",
+      "matchDate": "2026-12-19T13:14:38",
       "matchType": 50,
       "result": "win",
       "goalFor": 5,
-      "goalAgainst": 4,
-      "opponentNick": "대니보이v",
+      "goalAgainst": 3,
+      "opponentNick": "뚝무공이순신욱",
       "lineup": [
         {
           "spId": 827001615,
@@ -219,12 +219,12 @@
         },
         {
           "spId": 877001625,
-          "spPosition": 10,
+          "spPosition": 25,
           "spGrade": 11
         },
         {
           "spId": 881005589,
-          "spPosition": 2,
+          "spPosition": 12,
           "spGrade": 11
         },
         {
@@ -239,7 +239,7 @@
         },
         {
           "spId": 881190045,
-          "spPosition": 8,
+          "spPosition": 20,
           "spGrade": 11
         },
         {
@@ -264,7 +264,7 @@
         },
         {
           "spId": 810210514,
-          "spPosition": 5,
+          "spPosition": 9,
           "spGrade": 13
         },
         {
@@ -279,7 +279,7 @@
         },
         {
           "spId": 866231443,
-          "spPosition": 11,
+          "spPosition": 16,
           "spGrade": 11
         },
         {
@@ -294,7 +294,7 @@
         },
         {
           "spId": 854251854,
-          "spPosition": 9,
+          "spPosition": 11,
           "spGrade": 11
         },
         {
@@ -810,22 +810,37 @@
       ]
     },
     "2dd2edb174f63716078ffc324199edd1": {
-      "matchId": "6b2672aae8c699ab7cdd6aaf",
-      "matchDate": "2026-12-19T12:15:19",
+      "matchId": "6b26958a98b35a3ec5537575",
+      "matchDate": "2026-12-19T14:43:32",
       "matchType": 50,
       "result": "win",
-      "goalFor": 5,
-      "goalAgainst": 4,
-      "opponentNick": "리베라뚜",
+      "goalFor": 4,
+      "goalAgainst": 3,
+      "opponentNick": "도루왕박동원",
       "lineup": [
         {
-          "spId": 861001114,
+          "spId": 852001088,
+          "spPosition": 4,
+          "spGrade": 11
+        },
+        {
+          "spId": 861001109,
           "spPosition": 28,
           "spGrade": 11
         },
         {
+          "spId": 861001114,
+          "spPosition": 19,
+          "spGrade": 11
+        },
+        {
           "spId": 868001419,
-          "spPosition": 6,
+          "spPosition": 28,
+          "spGrade": 11
+        },
+        {
+          "spId": 861005099,
+          "spPosition": 28,
           "spGrade": 11
         },
         {
@@ -834,8 +849,23 @@
           "spGrade": 11
         },
         {
-          "spId": 861037576,
+          "spId": 100013128,
           "spPosition": 25,
+          "spGrade": 11
+        },
+        {
+          "spId": 231024630,
+          "spPosition": 0,
+          "spGrade": 13
+        },
+        {
+          "spId": 877028130,
+          "spPosition": 17,
+          "spGrade": 11
+        },
+        {
+          "spId": 861037576,
+          "spPosition": 18,
           "spGrade": 11
         },
         {
@@ -844,68 +874,38 @@
           "spGrade": 11
         },
         {
-          "spId": 877107715,
-          "spPosition": 4,
-          "spGrade": 11
-        },
-        {
-          "spId": 877135455,
-          "spPosition": 9,
-          "spGrade": 11
-        },
-        {
-          "spId": 848184941,
-          "spPosition": 17,
-          "spGrade": 11
-        },
-        {
-          "spId": 861191189,
+          "spId": 866177003,
           "spPosition": 28,
           "spGrade": 11
         },
         {
-          "spId": 886207410,
-          "spPosition": 11,
+          "spId": 515205812,
+          "spPosition": 28,
           "spGrade": 13
         },
         {
-          "spId": 877208128,
-          "spPosition": 28,
-          "spGrade": 11
-        },
-        {
-          "spId": 810210514,
+          "spId": 814206058,
           "spPosition": 3,
           "spGrade": 13
         },
         {
-          "spId": 877224232,
-          "spPosition": 19,
+          "spId": 100214098,
+          "spPosition": 11,
           "spGrade": 11
         },
         {
-          "spId": 280226268,
+          "spId": 280232656,
           "spPosition": 7,
           "spGrade": 13
         },
         {
-          "spId": 834233096,
-          "spPosition": 28,
-          "spGrade": 11
-        },
-        {
-          "spId": 815234102,
-          "spPosition": 28,
+          "spId": 885240638,
+          "spPosition": 9,
           "spGrade": 13
         },
         {
-          "spId": 834235840,
-          "spPosition": 0,
-          "spGrade": 13
-        },
-        {
-          "spId": 100243075,
-          "spPosition": 18,
+          "spId": 878255654,
+          "spPosition": 6,
           "spGrade": 11
         }
       ]
@@ -1517,13 +1517,13 @@
       ]
     },
     "b578e892bd97681f0d6bfbb1106d803a": {
-      "matchId": "6b267c738d340e1d2c336186",
-      "matchDate": "2026-12-19T12:56:32",
+      "matchId": "6b267f13aa14b7281a6d6d2a",
+      "matchDate": "2026-12-19T13:07:02",
       "matchType": 60,
-      "result": "lose",
-      "goalFor": 3,
-      "goalAgainst": 4,
-      "opponentNick": "잼맨",
+      "result": "win",
+      "goalFor": 1,
+      "goalAgainst": 0,
+      "opponentNick": "핀과제이크의모험",
       "lineup": [
         {
           "spId": 867001040,
