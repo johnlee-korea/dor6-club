@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:08:32.319Z",
+  "updated": "2026-12-19T02:09:22.789Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -4716,33 +4716,17 @@
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
       "ctrl": "keyboard",
-      "games": 292,
+      "games": 293,
       "ace": [
-        {
-          "spId": 845201024,
-          "group": "CB",
-          "pos": 4,
-          "games": 14,
-          "metric": "win",
-          "value": 3.64,
-          "base": 2.58,
-          "z": 1.77,
-          "title": {
-            "emoji": "🥷",
-            "name": "볼 탈취왕"
-          },
-          "goals": 0,
-          "assists": 0
-        },
         {
           "spId": 828209981,
           "group": "GK",
           "pos": 0,
-          "games": 14,
+          "games": 15,
           "metric": "pas",
-          "value": 2.71,
+          "value": 2.87,
           "base": 2.02,
-          "z": 1.35,
+          "z": 1.64,
           "title": {
             "emoji": "📨",
             "name": "패스 마스터"
@@ -4751,65 +4735,81 @@
           "assists": 1
         },
         {
-          "spId": 867223848,
-          "group": "ST",
-          "pos": 20,
-          "games": 16,
-          "metric": "sht",
-          "value": 3.06,
-          "base": 2.13,
-          "z": 1.25,
+          "spId": 845201024,
+          "group": "CB",
+          "pos": 4,
+          "games": 15,
+          "metric": "win",
+          "value": 3.4,
+          "base": 2.58,
+          "z": 1.37,
           "title": {
-            "emoji": "🏹",
-            "name": "슈팅 머신"
+            "emoji": "🥷",
+            "name": "볼 탈취왕"
           },
-          "goals": 13,
-          "assists": 6
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "spId": 867232656,
+          "group": "CB",
+          "pos": 6,
+          "games": 15,
+          "metric": "win",
+          "value": 3.4,
+          "base": 2.58,
+          "z": 1.37,
+          "title": {
+            "emoji": "🥷",
+            "name": "볼 탈취왕"
+          },
+          "goals": 1,
+          "assists": 0
         }
       ],
       "goalMins": {
         "for": [
           103,
-          140,
+          141,
           127,
           157,
-          116,
+          117,
           122,
           53
         ],
         "against": [
           118,
-          125,
+          126,
           136,
           171,
           163,
-          138,
+          139,
           44
         ]
       },
       "comebacks": 37,
       "lateWinners": 20,
       "manner": {
-        "games": 292,
+        "games": 293,
         "yellow": 6,
         "red": 1,
-        "foul": 145,
+        "foul": 146,
         "score": 0.57
       },
       "guide": {
         "v": 2,
-        "games": 292,
+        "games": 293,
         "split": true,
         "minSide": 15,
         "wlMembers": 21,
-        "summary": "292경기 105승 50무 137패 (승률 36%) · 경기당 득점 2.8 · 실점 3.1. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 경기당 실점이에요.",
+        "summary": "293경기 105승 51무 137패 (승률 36%) · 경기당 득점 2.8 · 실점 3.1. 가장 큰 무기는 태클 성공률, 가장 먼저 손볼 곳은 경기당 실점이에요.",
         "strengths": [
           {
             "k": "tackleRate",
             "label": "태클 성공률",
             "v": "67%",
             "avg": "55%",
-            "z": 2.29,
+            "z": 2.28,
             "win": "68%",
             "lose": "65%",
             "sig": false,
@@ -4850,7 +4850,7 @@
             "label": "결정력",
             "v": "44%",
             "avg": "48%",
-            "z": -0.57,
+            "z": -0.59,
             "win": "52%",
             "lose": "36%",
             "sig": false,
@@ -4910,7 +4910,7 @@
             "label": "태클 시도",
             "v": "6.7",
             "avg": "16.1",
-            "z": -2.36,
+            "z": -2.37,
             "win": "7.0",
             "lose": "6.4",
             "sig": false,
@@ -5050,10 +5050,10 @@
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
         "nick": "찬빛",
-        "games": 292,
+        "games": 293,
         "yellow": 6,
         "red": 1,
-        "foul": 145,
+        "foul": 146,
         "score": 0.57
       },
       {
