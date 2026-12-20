@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T21:59:02.527Z",
+  "updated": "2026-12-20T22:09:15.563Z",
   "week": {
-    "from": "2026-12-13T21:59:02.527Z",
+    "from": "2026-12-13T22:09:15.563Z",
     "rows": [
       {
         "ouid": "0ec85bc04c006744f49a284cd624bbbb",
@@ -659,20 +659,23 @@
       }
     },
     "8d32fed0280eb81bcf6bed6405a278d3": {
-      "games": 486,
+      "games": 490,
       "form": [
+        "lose",
+        "lose",
+        "lose",
+        "win",
         "draw",
         "lose",
         "draw",
-        "win",
-        "lose",
-        "win",
-        "win",
         "win",
         "lose",
         "win"
       ],
-      "streak": null,
+      "streak": {
+        "type": "lose",
+        "n": 3
+      },
       "rivals": {
         "nemesis": null,
         "prey": null,
@@ -1260,22 +1263,22 @@
       }
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
-      "games": 402,
+      "games": 403,
       "form": [
-        "lose",
-        "lose",
-        "win",
         "win",
         "lose",
         "lose",
         "win",
         "win",
         "lose",
+        "lose",
+        "win",
+        "win",
         "lose"
       ],
       "streak": {
-        "type": "lose",
-        "n": 2
+        "type": "win",
+        "n": 1
       },
       "rivals": {
         "nemesis": {
