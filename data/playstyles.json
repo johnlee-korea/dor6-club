@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:08:24.380Z",
+  "updated": "2026-12-20T04:09:15.804Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -911,30 +911,30 @@
       },
       "highs": [
         {
+          "k": "longGoal",
+          "label": "중거리골 비율",
+          "unit": "%",
+          "v": 0.173,
+          "avg": 0.095,
+          "z": 1.21,
+          "key": false
+        },
+        {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.279,
+          "v": 0.269,
           "avg": 0.184,
-          "z": 1.28,
+          "z": 1.15,
           "key": true
         },
         {
           "k": "poss",
           "label": "점유율",
           "unit": "avg%",
-          "v": 53.48,
+          "v": 53.6,
           "avg": 50.544,
-          "z": 1.02,
-          "key": false
-        },
-        {
-          "k": "longGoal",
-          "label": "중거리골 비율",
-          "unit": "%",
-          "v": 0.16,
-          "avg": 0.095,
-          "z": 1.01,
+          "z": 1.06,
           "key": false
         }
       ],
@@ -943,27 +943,27 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 11.08,
+          "v": 10.62,
           "avg": 16.122,
-          "z": -1.26,
+          "z": -1.38,
           "key": true
-        },
-        {
-          "k": "finish",
-          "label": "결정력",
-          "unit": "%",
-          "v": 0.406,
-          "avg": 0.481,
-          "z": -1.14,
-          "key": false
         },
         {
           "k": "effRate",
           "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.746,
+          "v": 0.737,
           "avg": 0.797,
-          "z": -1.04,
+          "z": -1.22,
+          "key": false
+        },
+        {
+          "k": "lateGoal",
+          "label": "후반 득점 비율",
+          "unit": "%",
+          "v": 0.488,
+          "avg": 0.586,
+          "z": -1.2,
           "key": false
         }
       ]
