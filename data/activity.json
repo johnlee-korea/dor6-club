@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T16:08:35.571Z",
+  "updated": "2026-12-21T16:18:09.269Z",
   "week": {
-    "from": "2026-12-14T16:08:35.571Z",
+    "from": "2026-12-14T16:18:09.269Z",
     "rows": [
       {
         "ouid": "0ec85bc04c006744f49a284cd624bbbb",
@@ -34,9 +34,9 @@
       {
         "ouid": "9052276188238316b9fc057307e0d58c",
         "nick": "휴민트",
-        "games": 86,
-        "wins": 37,
-        "winRate": 43
+        "games": 85,
+        "wins": 36,
+        "winRate": 42
       }
     ]
   },
@@ -111,9 +111,10 @@
       }
     },
     "f3804c4f7f55e85ed62f2732aa40eb33": {
-      "games": 926,
+      "games": 927,
       "form": [
         "draw",
+        "lose",
         "win",
         "lose",
         "lose",
@@ -121,8 +122,7 @@
         "lose",
         "win",
         "draw",
-        "win",
-        "draw"
+        "win"
       ],
       "streak": null,
       "rivals": {
@@ -166,20 +166,21 @@
           {
             "ouid": "9052276188238316b9fc057307e0d58c",
             "nick": "휴민트",
-            "games": 36,
+            "games": 37,
             "win": 25,
             "draw": 6,
-            "lose": 5,
-            "rate": 75
+            "lose": 6,
+            "rate": 73
           }
         ],
-        "internalGames": 245
+        "internalGames": 246
       }
     },
     "ec6b3d922b94994ccd28de27367cf479": {
-      "games": 737,
+      "games": 738,
       "form": [
         "win",
+        "win",
         "draw",
         "draw",
         "win",
@@ -187,12 +188,11 @@
         "win",
         "lose",
         "draw",
-        "win",
         "win"
       ],
       "streak": {
         "type": "win",
-        "n": 1
+        "n": 2
       },
       "rivals": {
         "nemesis": {
@@ -217,8 +217,8 @@
           {
             "ouid": "f3804c4f7f55e85ed62f2732aa40eb33",
             "nick": "문선생",
-            "games": 82,
-            "win": 35,
+            "games": 83,
+            "win": 36,
             "draw": 20,
             "lose": 27,
             "rate": 51
@@ -242,7 +242,7 @@
             "rate": 30
           }
         ],
-        "internalGames": 162
+        "internalGames": 163
       }
     },
     "a657df6cfcd103e150c3ae1145cd51a8": {
