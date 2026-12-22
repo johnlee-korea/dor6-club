@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:09:28.611Z",
+  "updated": "2026-12-22T14:09:47.437Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -707,9 +707,9 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.251,
+          "v": 0.253,
           "avg": 0.133,
-          "z": 2.56,
+          "z": 2.61,
           "key": true
         },
         {
@@ -725,9 +725,9 @@
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.436,
+          "v": 0.428,
           "avg": 0.33,
-          "z": 0.91,
+          "z": 0.83,
           "key": false
         }
       ],
@@ -738,7 +738,7 @@
           "unit": "%",
           "v": 0.152,
           "avg": 0.291,
-          "z": -1.84,
+          "z": -1.85,
           "key": false
         },
         {
@@ -1042,21 +1042,23 @@
     "8d32fed0280eb81bcf6bed6405a278d3": {
       "games": 50,
       "style": {
-        "name": "패스 대신 중거리",
-        "line": "패스가 꼬이면 그냥 박스 밖에서 때린다",
+        "name": "무한 포격",
+        "line": "들어갈 때까지 박스 밖 포격",
         "basis": [
+          "shots+",
           "longShot+",
-          "passRate-"
-        ]
+          "finish-"
+        ],
+        "rare": true
       },
       "highs": [
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.299,
+          "v": 0.293,
           "avg": 0.184,
-          "z": 1.55,
+          "z": 1.48,
           "key": true
         },
         {
@@ -1069,13 +1071,13 @@
           "key": false
         },
         {
-          "k": "longGoal",
-          "label": "중거리골 비율",
-          "unit": "%",
-          "v": 0.161,
-          "avg": 0.095,
-          "z": 1.03,
-          "key": false
+          "k": "shots",
+          "label": "경기당 슈팅",
+          "unit": "",
+          "v": 7.78,
+          "avg": 6.685,
+          "z": 1.04,
+          "key": true
         }
       ],
       "lows": [
@@ -1083,27 +1085,27 @@
           "k": "passRate",
           "label": "패스 성공률",
           "unit": "%",
-          "v": 0.863,
+          "v": 0.864,
           "avg": 0.89,
-          "z": -1.43,
-          "key": true
+          "z": -1.4,
+          "key": false
         },
         {
           "k": "finish",
           "label": "결정력",
           "unit": "%",
-          "v": 0.403,
+          "v": 0.404,
           "avg": 0.481,
-          "z": -1.18,
-          "key": false
+          "z": -1.17,
+          "key": true
         },
         {
-          "k": "boxGoal",
-          "label": "박스안골 비율",
+          "k": "lobRatio",
+          "label": "띄우는 패스 비율",
           "unit": "%",
-          "v": 0.806,
-          "avg": 0.885,
-          "z": -1.13,
+          "v": 0.003,
+          "avg": 0.013,
+          "z": -1.07,
           "key": false
         }
       ]
@@ -1111,11 +1113,10 @@
     "f8744e3b6044a3e44de9764d3d3ef81c": {
       "games": 50,
       "style": {
-        "name": "원터치 발리",
-        "line": "잡을 시간이 어딨어, 바로 발리",
+        "name": "정직한 슈터",
+        "line": "감아차기? 난 정직하게 일반 슛",
         "basis": [
-          "volley+",
-          "dribble-"
+          "finesse-"
         ]
       },
       "highs": [
@@ -1123,27 +1124,27 @@
           "k": "ga",
           "label": "경기당 실점",
           "unit": "",
-          "v": 3.66,
+          "v": 3.7,
           "avg": 2.623,
-          "z": 1.84,
+          "z": 1.91,
           "key": false
         },
         {
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.122,
+          "v": 0.127,
           "avg": 0.063,
-          "z": 1.11,
-          "key": true
+          "z": 1.19,
+          "key": false
         },
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.262,
+          "v": 0.265,
           "avg": 0.184,
-          "z": 1.05,
+          "z": 1.1,
           "key": false
         }
       ],
@@ -1152,19 +1153,19 @@
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.172,
+          "v": 0.17,
           "avg": 0.33,
-          "z": -1.35,
-          "key": false
+          "z": -1.36,
+          "key": true
         },
         {
-          "k": "dribble",
-          "label": "경기당 드리블",
+          "k": "offside",
+          "label": "오프사이드",
           "unit": "",
-          "v": 71.72,
-          "avg": 78.402,
-          "z": -0.73,
-          "key": true
+          "v": 0.3,
+          "avg": 0.465,
+          "z": -0.8,
+          "key": false
         },
         {
           "k": "setGoal",
@@ -1664,11 +1665,11 @@
     "980d209770b51f1cc39d22e82cb2d01c": {
       "games": 50,
       "style": {
-        "name": "크로스-헤더 공식",
-        "line": "측면에서 올리고 머리로 끝낸다",
+        "name": "로또 롱패스",
+        "line": "멀리 차고 기도한다",
         "basis": [
-          "headShot+",
-          "lobRatio+"
+          "longRatio+",
+          "passRate-"
         ]
       },
       "highs": [
@@ -1676,28 +1677,28 @@
           "k": "longRatio",
           "label": "롱패스 비율",
           "unit": "%",
-          "v": 0.103,
+          "v": 0.1,
           "avg": 0.047,
-          "z": 2.46,
-          "key": false
+          "z": 2.32,
+          "key": true
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.399,
+          "v": 0.351,
           "avg": 0.176,
-          "z": 2.17,
-          "key": true
+          "z": 1.7,
+          "key": false
         },
         {
           "k": "lobRatio",
           "label": "띄우는 패스 비율",
           "unit": "%",
-          "v": 0.029,
+          "v": 0.027,
           "avg": 0.013,
-          "z": 1.89,
-          "key": true
+          "z": 1.6,
+          "key": false
         }
       ],
       "lows": [
@@ -1705,27 +1706,27 @@
           "k": "passRate",
           "label": "패스 성공률",
           "unit": "%",
-          "v": 0.865,
+          "v": 0.867,
           "avg": 0.89,
-          "z": -1.33,
-          "key": false
+          "z": -1.24,
+          "key": true
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.212,
+          "v": 0.224,
           "avg": 0.33,
-          "z": -1,
+          "z": -0.9,
           "key": false
         },
         {
           "k": "dribble",
           "label": "경기당 드리블",
           "unit": "",
-          "v": 70.5,
+          "v": 70.74,
           "avg": 78.402,
-          "z": -0.86,
+          "z": -0.83,
           "key": false
         }
       ]
