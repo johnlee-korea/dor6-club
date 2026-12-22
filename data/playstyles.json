@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:02:55.301Z",
+  "updated": "2026-12-22T02:08:20.289Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1747,27 +1747,27 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 24.18,
+          "v": 24.28,
           "avg": 16.122,
-          "z": 2.02,
+          "z": 2.05,
           "key": true
         },
         {
           "k": "corner",
           "label": "코너킥",
           "unit": "",
-          "v": 1.96,
+          "v": 2,
           "avg": 1.406,
-          "z": 1.2,
+          "z": 1.28,
           "key": false
         },
         {
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.178,
+          "v": 0.173,
           "avg": 0.133,
-          "z": 0.97,
+          "z": 0.86,
           "key": true
         }
       ],
@@ -1776,27 +1776,27 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.463,
+          "v": 0.465,
           "avg": 0.547,
-          "z": -1.57,
+          "z": -1.54,
           "key": false
         },
         {
-          "k": "lobRatio",
-          "label": "띄우는 패스 비율",
-          "unit": "%",
-          "v": 0.004,
-          "avg": 0.013,
-          "z": -1.02,
+          "k": "setGoal",
+          "label": "세트피스골",
+          "unit": "",
+          "v": 0,
+          "avg": 0.103,
+          "z": -1.1,
           "key": false
         },
         {
           "k": "wideShot",
           "label": "측면 각도 슈팅",
           "unit": "%",
-          "v": 0.218,
+          "v": 0.223,
           "avg": 0.291,
-          "z": -0.97,
+          "z": -0.9,
           "key": false
         }
       ]
