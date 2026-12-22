@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:08:29.245Z",
+  "updated": "2026-12-22T08:08:17.093Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -695,11 +695,11 @@
     "2dd2edb174f63716078ffc324199edd1": {
       "games": 50,
       "style": {
-        "name": "땅볼 스루 장인",
-        "line": "공 띄울 일 없이 발밑 스루로 뚫는다",
+        "name": "오프사이드 공장",
+        "line": "스루패스 버튼 닳는 오프사이드 제조기",
         "basis": [
           "throughRatio+",
-          "lobRatio-"
+          "offside+"
         ]
       },
       "highs": [
@@ -707,27 +707,27 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.247,
+          "v": 0.251,
           "avg": 0.133,
-          "z": 2.49,
+          "z": 2.56,
           "key": true
         },
         {
           "k": "offside",
           "label": "오프사이드",
           "unit": "",
-          "v": 0.68,
+          "v": 0.72,
           "avg": 0.465,
-          "z": 1.04,
-          "key": false
+          "z": 1.23,
+          "key": true
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.445,
+          "v": 0.436,
           "avg": 0.33,
-          "z": 0.98,
+          "z": 0.91,
           "key": false
         }
       ],
@@ -736,18 +736,18 @@
           "k": "wideShot",
           "label": "측면 각도 슈팅",
           "unit": "%",
-          "v": 0.153,
+          "v": 0.152,
           "avg": 0.291,
-          "z": -1.83,
+          "z": -1.84,
           "key": false
         },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.011,
+          "v": 0.007,
           "avg": 0.117,
-          "z": -1.27,
+          "z": -1.32,
           "key": false
         },
         {
@@ -757,7 +757,7 @@
           "v": 0.002,
           "avg": 0.013,
           "z": -1.19,
-          "key": true
+          "key": false
         }
       ]
     },
