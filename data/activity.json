@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T10:08:18.200Z",
+  "updated": "2026-12-23T12:08:09.348Z",
   "week": {
-    "from": "2026-12-16T10:08:18.200Z",
+    "from": "2026-12-16T12:08:09.348Z",
     "rows": [
       {
         "ouid": "0ec85bc04c006744f49a284cd624bbbb",
         "nick": "땜쟁",
-        "games": 135,
-        "wins": 62,
+        "games": 133,
+        "wins": 61,
         "winRate": 46
       },
       {
@@ -20,16 +20,16 @@
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
         "nick": "미드필더",
-        "games": 99,
-        "wins": 41,
-        "winRate": 41
+        "games": 101,
+        "wins": 42,
+        "winRate": 42
       },
       {
         "ouid": "b80a06acac01ad21b0aa609c2699d58b",
         "nick": "Dor6똘콩스",
-        "games": 81,
-        "wins": 40,
-        "winRate": 49
+        "games": 74,
+        "wins": 39,
+        "winRate": 53
       },
       {
         "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
@@ -446,8 +446,10 @@
       }
     },
     "2dd2edb174f63716078ffc324199edd1": {
-      "games": 1410,
+      "games": 1412,
       "form": [
+        "win",
+        "lose",
         "lose",
         "win",
         "win",
@@ -455,12 +457,10 @@
         "win",
         "lose",
         "win",
-        "draw",
-        "draw",
-        "win"
+        "draw"
       ],
       "streak": {
-        "type": "lose",
+        "type": "win",
         "n": 1
       },
       "rivals": {
