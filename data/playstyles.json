@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:09:26.022Z",
+  "updated": "2026-12-23T18:08:17.104Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -713,21 +713,21 @@
           "key": true
         },
         {
-          "k": "offside",
-          "label": "오프사이드",
-          "unit": "",
-          "v": 0.66,
-          "avg": 0.465,
-          "z": 0.94,
+          "k": "effRate",
+          "label": "유효슈팅 비율",
+          "unit": "%",
+          "v": 0.845,
+          "avg": 0.797,
+          "z": 0.98,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.438,
+          "v": 0.432,
           "avg": 0.33,
-          "z": 0.92,
+          "z": 0.87,
           "key": false
         }
       ],
@@ -736,16 +736,16 @@
           "k": "wideShot",
           "label": "측면 각도 슈팅",
           "unit": "%",
-          "v": 0.152,
+          "v": 0.151,
           "avg": 0.291,
-          "z": -1.85,
+          "z": -1.86,
           "key": false
         },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.003,
+          "v": 0.004,
           "avg": 0.117,
           "z": -1.36,
           "key": false
@@ -754,9 +754,9 @@
           "k": "lobRatio",
           "label": "띄우는 패스 비율",
           "unit": "%",
-          "v": 0.002,
+          "v": 0.003,
           "avg": 0.013,
-          "z": -1.17,
+          "z": -1.15,
           "key": true
         }
       ]
@@ -1675,57 +1675,57 @@
           "k": "longRatio",
           "label": "롱패스 비율",
           "unit": "%",
-          "v": 0.1,
+          "v": 0.092,
           "avg": 0.047,
-          "z": 2.32,
+          "z": 1.98,
           "key": true
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.351,
+          "v": 0.305,
           "avg": 0.176,
-          "z": 1.7,
+          "z": 1.26,
           "key": false
         },
         {
           "k": "lobRatio",
           "label": "띄우는 패스 비율",
           "unit": "%",
-          "v": 0.027,
+          "v": 0.023,
           "avg": 0.013,
-          "z": 1.6,
+          "z": 1.16,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "passRate",
-          "label": "패스 성공률",
+          "k": "effRate",
+          "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.867,
-          "avg": 0.89,
-          "z": -1.24,
-          "key": true
+          "v": 0.749,
+          "avg": 0.797,
+          "z": -0.98,
+          "key": false
         },
         {
-          "k": "finesse",
-          "label": "감아차기 비율",
+          "k": "headGoal",
+          "label": "헤더골 비율",
           "unit": "%",
-          "v": 0.224,
-          "avg": 0.33,
+          "v": 0,
+          "avg": 0.084,
           "z": -0.9,
           "key": false
         },
         {
-          "k": "dribble",
-          "label": "경기당 드리블",
-          "unit": "",
-          "v": 70.74,
-          "avg": 78.402,
-          "z": -0.83,
-          "key": false
+          "k": "passRate",
+          "label": "패스 성공률",
+          "unit": "%",
+          "v": 0.874,
+          "avg": 0.89,
+          "z": -0.89,
+          "key": true
         }
       ]
     },
