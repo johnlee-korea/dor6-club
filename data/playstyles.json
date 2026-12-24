@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:08:07.393Z",
+  "updated": "2026-12-24T20:08:47.947Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -147,26 +147,26 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.228,
+          "v": 0.229,
           "avg": 0.133,
-          "z": 2.08,
+          "z": 2.1,
           "key": true
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.44,
+          "v": 0.435,
           "avg": 0.33,
-          "z": 0.93,
+          "z": 0.89,
           "key": false
         },
         {
-          "k": "shots",
-          "label": "경기당 슈팅",
+          "k": "block",
+          "label": "블락 시도",
           "unit": "",
-          "v": 7.48,
-          "avg": 6.685,
+          "v": 4.98,
+          "avg": 4.337,
           "z": 0.75,
           "key": false
         }
@@ -176,27 +176,27 @@
           "k": "dribble",
           "label": "경기당 드리블",
           "unit": "",
-          "v": 60.52,
+          "v": 60.64,
           "avg": 78.402,
-          "z": -1.94,
+          "z": -1.93,
           "key": true
         },
         {
           "k": "finish",
           "label": "결정력",
           "unit": "%",
-          "v": 0.364,
+          "v": 0.371,
           "avg": 0.481,
-          "z": -1.77,
+          "z": -1.65,
           "key": false
         },
         {
           "k": "poss",
           "label": "점유율",
           "unit": "avg%",
-          "v": 46.7,
+          "v": 46.82,
           "avg": 50.544,
-          "z": -1.33,
+          "z": -1.29,
           "key": false
         }
       ]
@@ -695,11 +695,11 @@
     "2dd2edb174f63716078ffc324199edd1": {
       "games": 50,
       "style": {
-        "name": "땅볼 스루 장인",
-        "line": "공 띄울 일 없이 발밑 스루로 뚫는다",
+        "name": "스루 아니면 중거리",
+        "line": "뚫리면 찔러주고, 막히면 멀리서 쏜다",
         "basis": [
-          "throughRatio+",
-          "lobRatio-"
+          "longShot+",
+          "throughRatio+"
         ]
       },
       "highs": [
@@ -707,27 +707,27 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.257,
+          "v": 0.272,
           "avg": 0.133,
-          "z": 2.7,
+          "z": 3.04,
           "key": true
         },
         {
-          "k": "effRate",
-          "label": "유효슈팅 비율",
+          "k": "longShot",
+          "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.849,
-          "avg": 0.797,
-          "z": 1.07,
-          "key": false
+          "v": 0.27,
+          "avg": 0.184,
+          "z": 1.16,
+          "key": true
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.446,
+          "v": 0.444,
           "avg": 0.33,
-          "z": 0.99,
+          "z": 0.97,
           "key": false
         }
       ],
@@ -736,28 +736,28 @@
           "k": "wideShot",
           "label": "측면 각도 슈팅",
           "unit": "%",
-          "v": 0.163,
+          "v": 0.153,
           "avg": 0.291,
-          "z": -1.7,
+          "z": -1.84,
           "key": false
         },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.003,
+          "v": 0.007,
           "avg": 0.117,
-          "z": -1.36,
+          "z": -1.32,
           "key": false
         },
         {
-          "k": "lobRatio",
-          "label": "띄우는 패스 비율",
+          "k": "headShot",
+          "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.003,
-          "avg": 0.013,
-          "z": -1.1,
-          "key": true
+          "v": 0.054,
+          "avg": 0.176,
+          "z": -1.18,
+          "key": false
         }
       ]
     },
@@ -1732,11 +1732,11 @@
     "10512ddbc79f7b043f02f62eac238b37": {
       "games": 50,
       "style": {
-        "name": "뺏고 찌르고",
-        "line": "압박으로 뺏고 바로 스루패스",
+        "name": "뺏고 흘리는",
+        "line": "뺏는 건 잘하는데 주는 게 문제",
         "basis": [
           "tackleTry+",
-          "throughRatio+"
+          "passRate-"
         ]
       },
       "highs": [
@@ -1744,28 +1744,28 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 24.28,
+          "v": 24.36,
           "avg": 16.122,
-          "z": 2.05,
+          "z": 2.07,
           "key": true
         },
         {
           "k": "corner",
           "label": "코너킥",
           "unit": "",
-          "v": 2,
+          "v": 1.96,
           "avg": 1.406,
-          "z": 1.28,
+          "z": 1.2,
           "key": false
         },
         {
-          "k": "throughRatio",
-          "label": "스루패스 비율",
+          "k": "shortRatio",
+          "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.173,
-          "avg": 0.133,
-          "z": 0.86,
-          "key": true
+          "v": 0.766,
+          "avg": 0.699,
+          "z": 0.87,
+          "key": false
         }
       ],
       "lows": [
@@ -1773,9 +1773,9 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.465,
+          "v": 0.462,
           "avg": 0.547,
-          "z": -1.54,
+          "z": -1.59,
           "key": false
         },
         {
@@ -1788,13 +1788,13 @@
           "key": false
         },
         {
-          "k": "wideShot",
-          "label": "측면 각도 슈팅",
+          "k": "passRate",
+          "label": "패스 성공률",
           "unit": "%",
-          "v": 0.223,
-          "avg": 0.291,
-          "z": -0.9,
-          "key": false
+          "v": 0.874,
+          "avg": 0.89,
+          "z": -0.85,
+          "key": true
         }
       ]
     },
@@ -1882,56 +1882,56 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.187,
+          "v": 0.191,
           "avg": 0.133,
-          "z": 1.17,
+          "z": 1.27,
           "key": true
         },
         {
           "k": "passRate",
           "label": "패스 성공률",
           "unit": "%",
-          "v": 0.91,
+          "v": 0.911,
           "avg": 0.89,
-          "z": 1.09,
+          "z": 1.11,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.443,
+          "v": 0.448,
           "avg": 0.33,
-          "z": 0.97,
+          "z": 1.01,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "gf",
-          "label": "경기당 득점",
-          "unit": "",
-          "v": 2.54,
-          "avg": 3.193,
-          "z": -1.14,
-          "key": true
-        },
-        {
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.493,
+          "v": 0.485,
           "avg": 0.547,
-          "z": -1,
+          "z": -1.16,
           "key": false
         },
         {
-          "k": "longRatio",
-          "label": "롱패스 비율",
-          "unit": "%",
-          "v": 0.028,
-          "avg": 0.047,
-          "z": -0.86,
+          "k": "gf",
+          "label": "경기당 득점",
+          "unit": "",
+          "v": 2.58,
+          "avg": 3.193,
+          "z": -1.07,
+          "key": true
+        },
+        {
+          "k": "block",
+          "label": "블락 시도",
+          "unit": "",
+          "v": 3.54,
+          "avg": 4.337,
+          "z": -0.93,
           "key": false
         }
       ]
