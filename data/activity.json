@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T08:09:15.973Z",
+  "updated": "2026-12-24T10:09:21.339Z",
   "week": {
-    "from": "2026-12-17T08:09:15.973Z",
+    "from": "2026-12-17T10:09:21.339Z",
     "rows": [
       {
         "ouid": "c4d139e665756377869b9a9dfc998e6b",
         "nick": "미도물산",
-        "games": 141,
+        "games": 142,
         "wins": 59,
         "winRate": 42
       },
@@ -25,18 +25,18 @@
         "winRate": 39
       },
       {
+        "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
+        "nick": "찬빛",
+        "games": 75,
+        "wins": 36,
+        "winRate": 48
+      },
+      {
         "ouid": "b80a06acac01ad21b0aa609c2699d58b",
         "nick": "Dor6똘콩스",
         "games": 74,
         "wins": 41,
         "winRate": 55
-      },
-      {
-        "ouid": "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5",
-        "nick": "찬빛",
-        "games": 74,
-        "wins": 36,
-        "winRate": 49
       }
     ]
   },
@@ -518,22 +518,22 @@
       }
     },
     "c4d139e665756377869b9a9dfc998e6b": {
-      "games": 461,
+      "games": 462,
       "form": [
         "lose",
         "lose",
         "lose",
-        "win",
         "lose",
         "win",
         "lose",
+        "win",
         "lose",
         "lose",
         "lose"
       ],
       "streak": {
         "type": "lose",
-        "n": 3
+        "n": 4
       },
       "rivals": {
         "nemesis": null,
@@ -1073,23 +1073,20 @@
       }
     },
     "980d209770b51f1cc39d22e82cb2d01c": {
-      "games": 549,
+      "games": 553,
       "form": [
+        "draw",
+        "win",
+        "lose",
+        "win",
         "win",
         "win",
         "lose",
         "win",
         "draw",
-        "win",
-        "lose",
-        "lose",
-        "win",
-        "draw"
+        "win"
       ],
-      "streak": {
-        "type": "win",
-        "n": 2
-      },
+      "streak": null,
       "rivals": {
         "nemesis": null,
         "prey": {
@@ -1254,8 +1251,9 @@
       }
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
-      "games": 433,
+      "games": 434,
       "form": [
+        "lose",
         "win",
         "lose",
         "lose",
@@ -1264,11 +1262,10 @@
         "lose",
         "win",
         "draw",
-        "win",
-        "draw"
+        "win"
       ],
       "streak": {
-        "type": "win",
+        "type": "lose",
         "n": 1
       },
       "rivals": {
