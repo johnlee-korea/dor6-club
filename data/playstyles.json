@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:09:08.854Z",
+  "updated": "2026-12-24T14:27:52.172Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1663,70 +1663,68 @@
     "980d209770b51f1cc39d22e82cb2d01c": {
       "games": 50,
       "style": {
-        "name": "파상 포격",
-        "line": "코너킥에 중거리까지 다 두드리는데 안 열린다",
+        "name": "관중석 기념품 배달부",
+        "line": "중거리 한 방이 관중석으로 선물",
         "basis": [
           "longShot+",
-          "corner+",
           "finish-"
-        ],
-        "rare": true
+        ]
       },
       "highs": [
         {
           "k": "longRatio",
           "label": "롱패스 비율",
           "unit": "%",
-          "v": 0.076,
+          "v": 0.073,
           "avg": 0.047,
-          "z": 1.25,
+          "z": 1.11,
           "key": false
         },
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.239,
+          "v": 0.246,
           "avg": 0.184,
-          "z": 0.75,
+          "z": 0.84,
           "key": true
         },
         {
-          "k": "corner",
-          "label": "코너킥",
+          "k": "tackleTry",
+          "label": "태클 시도",
           "unit": "",
-          "v": 1.72,
-          "avg": 1.406,
-          "z": 0.68,
-          "key": true
+          "v": 19.08,
+          "avg": 16.122,
+          "z": 0.74,
+          "key": false
         }
       ],
       "lows": [
         {
-          "k": "effRate",
-          "label": "유효슈팅 비율",
-          "unit": "%",
-          "v": 0.733,
-          "avg": 0.797,
-          "z": -1.31,
-          "key": false
-        },
-        {
           "k": "finish",
           "label": "결정력",
           "unit": "%",
-          "v": 0.403,
+          "v": 0.402,
           "avg": 0.481,
-          "z": -1.17,
+          "z": -1.19,
           "key": true
+        },
+        {
+          "k": "effRate",
+          "label": "유효슈팅 비율",
+          "unit": "%",
+          "v": 0.739,
+          "avg": 0.797,
+          "z": -1.19,
+          "key": false
         },
         {
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.493,
+          "v": 0.485,
           "avg": 0.547,
-          "z": -1.01,
+          "z": -1.15,
           "key": false
         }
       ]
