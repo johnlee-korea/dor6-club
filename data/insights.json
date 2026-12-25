@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:08:23.748Z",
+  "updated": "2026-12-25T18:08:35.656Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -3992,50 +3992,44 @@
       "games": 146,
       "ace": [
         {
-          "spId": 848180930,
-          "group": "ST",
-          "pos": 24,
+          "spId": 804263063,
+          "group": "GK",
+          "pos": 0,
+          "games": 21,
+          "metric": "rt",
+          "value": 6.7,
+          "base": 6.23,
+          "z": 1.19,
+          "title": {
+            "emoji": "⭐",
+            "name": "믿을맨"
+          },
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "spId": 234162835,
+          "group": "GK",
+          "pos": 0,
+          "games": 19,
+          "metric": "rt",
+          "value": 6.31,
+          "base": 6.23,
+          "z": 0.2,
+          "title": null,
+          "goals": 0,
+          "assists": 0
+        },
+        {
+          "spId": 251186153,
+          "group": "GK",
+          "pos": 0,
           "games": 8,
-          "metric": "sht",
-          "value": 3.63,
-          "base": 2.13,
-          "z": 2,
-          "title": {
-            "emoji": "🏹",
-            "name": "슈팅 머신"
-          },
-          "goals": 16,
-          "assists": 1
-        },
-        {
-          "spId": 839005589,
-          "group": "W",
-          "pos": 16,
-          "games": 19,
-          "metric": "ast",
-          "value": 1,
-          "base": 0.47,
-          "z": 1.99,
-          "title": {
-            "emoji": "🎯",
-            "name": "킬패스 장인"
-          },
-          "goals": 3,
-          "assists": 19
-        },
-        {
-          "spId": 845001419,
-          "group": "CB",
-          "pos": 6,
-          "games": 19,
-          "metric": "int",
-          "value": 2.79,
-          "base": 1.83,
-          "z": 1.71,
-          "title": {
-            "emoji": "🚧",
-            "name": "길목 차단기"
-          },
+          "metric": "pas",
+          "value": 1.63,
+          "base": 2.02,
+          "z": -0.76,
+          "title": null,
           "goals": 0,
           "assists": 0
         }
