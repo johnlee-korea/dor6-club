@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:18:06.093Z",
+  "updated": "2026-12-25T00:09:16.909Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1732,11 +1732,10 @@
     "10512ddbc79f7b043f02f62eac238b37": {
       "games": 50,
       "style": {
-        "name": "뺏고 흘리는",
-        "line": "뺏는 건 잘하는데 주는 게 문제",
+        "name": "태클 광전사",
+        "line": "보이면 일단 발부터 넣는다",
         "basis": [
-          "tackleTry+",
-          "passRate-"
+          "tackleTry+"
         ]
       },
       "highs": [
@@ -1744,27 +1743,27 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 24.36,
+          "v": 24.34,
           "avg": 16.122,
-          "z": 2.07,
+          "z": 2.06,
           "key": true
         },
         {
           "k": "corner",
           "label": "코너킥",
           "unit": "",
-          "v": 1.96,
+          "v": 1.92,
           "avg": 1.406,
-          "z": 1.2,
+          "z": 1.11,
           "key": false
         },
         {
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.766,
+          "v": 0.768,
           "avg": 0.699,
-          "z": 0.87,
+          "z": 0.89,
           "key": false
         }
       ],
@@ -1773,9 +1772,9 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.462,
+          "v": 0.458,
           "avg": 0.547,
-          "z": -1.59,
+          "z": -1.67,
           "key": false
         },
         {
@@ -1788,13 +1787,13 @@
           "key": false
         },
         {
-          "k": "passRate",
-          "label": "패스 성공률",
+          "k": "effRate",
+          "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.874,
-          "avg": 0.89,
-          "z": -0.85,
-          "key": true
+          "v": 0.751,
+          "avg": 0.797,
+          "z": -0.95,
+          "key": false
         }
       ]
     },
