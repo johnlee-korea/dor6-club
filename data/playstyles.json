@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:09:15.864Z",
+  "updated": "2026-12-26T10:08:21.668Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -707,40 +707,31 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.301,
+          "v": 0.299,
           "avg": 0.133,
-          "z": 3.65,
+          "z": 3.63,
           "key": true
         },
         {
           "k": "longGoal",
           "label": "중거리골 비율",
           "unit": "%",
-          "v": 0.2,
+          "v": 0.196,
           "avg": 0.095,
-          "z": 1.63,
+          "z": 1.57,
           "key": false
         },
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.295,
+          "v": 0.294,
           "avg": 0.184,
-          "z": 1.51,
+          "z": 1.48,
           "key": true
         }
       ],
       "lows": [
-        {
-          "k": "boxGoal",
-          "label": "박스안골 비율",
-          "unit": "%",
-          "v": 0.787,
-          "avg": 0.885,
-          "z": -1.42,
-          "key": false
-        },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
@@ -751,12 +742,21 @@
           "key": false
         },
         {
+          "k": "boxGoal",
+          "label": "박스안골 비율",
+          "unit": "%",
+          "v": 0.791,
+          "avg": 0.885,
+          "z": -1.36,
+          "key": false
+        },
+        {
           "k": "wideShot",
           "label": "측면 각도 슈팅",
           "unit": "%",
-          "v": 0.196,
+          "v": 0.201,
           "avg": 0.291,
-          "z": -1.26,
+          "z": -1.19,
           "key": false
         }
       ]
@@ -1663,68 +1663,68 @@
     "980d209770b51f1cc39d22e82cb2d01c": {
       "games": 50,
       "style": {
-        "name": "관중석 기념품 배달부",
-        "line": "중거리 한 방이 관중석으로 선물",
+        "name": "관중석 VIP 배송",
+        "line": "박스 밖에서 쏘고 관중석으로 배송 완료",
         "basis": [
           "longShot+",
-          "finish-"
+          "effRate-"
         ]
       },
       "highs": [
         {
-          "k": "longRatio",
-          "label": "롱패스 비율",
-          "unit": "%",
-          "v": 0.073,
-          "avg": 0.047,
-          "z": 1.11,
-          "key": false
-        },
-        {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.246,
+          "v": 0.255,
           "avg": 0.184,
-          "z": 0.84,
+          "z": 0.96,
           "key": true
         },
         {
-          "k": "tackleTry",
-          "label": "태클 시도",
+          "k": "longRatio",
+          "label": "롱패스 비율",
+          "unit": "%",
+          "v": 0.068,
+          "avg": 0.047,
+          "z": 0.92,
+          "key": false
+        },
+        {
+          "k": "ga",
+          "label": "경기당 실점",
           "unit": "",
-          "v": 19.08,
-          "avg": 16.122,
+          "v": 3.04,
+          "avg": 2.623,
           "z": 0.74,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "finish",
-          "label": "결정력",
-          "unit": "%",
-          "v": 0.402,
-          "avg": 0.481,
-          "z": -1.19,
-          "key": true
-        },
-        {
           "k": "effRate",
           "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.739,
+          "v": 0.733,
           "avg": 0.797,
-          "z": -1.19,
+          "z": -1.31,
+          "key": true
+        },
+        {
+          "k": "finish",
+          "label": "결정력",
+          "unit": "%",
+          "v": 0.404,
+          "avg": 0.481,
+          "z": -1.17,
           "key": false
         },
         {
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.485,
+          "v": 0.488,
           "avg": 0.547,
-          "z": -1.15,
+          "z": -1.1,
           "key": false
         }
       ]
@@ -2020,27 +2020,27 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.642,
+          "v": 0.63,
           "avg": 0.547,
-          "z": 1.77,
+          "z": 1.55,
           "key": true
         },
         {
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 5.36,
+          "v": 5.46,
           "avg": 4.337,
-          "z": 1.2,
+          "z": 1.32,
           "key": false
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.297,
+          "v": 0.298,
           "avg": 0.176,
-          "z": 1.18,
+          "z": 1.19,
           "key": false
         }
       ],
@@ -2049,27 +2049,27 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 7.7,
+          "v": 7.78,
           "avg": 16.122,
-          "z": -2.11,
+          "z": -2.09,
           "key": true
         },
         {
           "k": "foul",
           "label": "파울",
           "unit": "",
-          "v": 0.52,
+          "v": 0.48,
           "avg": 0.985,
-          "z": -1.29,
+          "z": -1.4,
           "key": false
         },
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.098,
+          "v": 0.102,
           "avg": 0.184,
-          "z": -1.16,
+          "z": -1.11,
           "key": false
         }
       ]
