@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:08:26.303Z",
+  "updated": "2026-12-26T20:08:47.495Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -695,11 +695,11 @@
     "2dd2edb174f63716078ffc324199edd1": {
       "games": 50,
       "style": {
-        "name": "건너뛰는 패서",
-        "line": "옆 패스는 건너뛰고 바로 뒷공간",
+        "name": "스루 아니면 중거리",
+        "line": "뚫리면 찔러주고, 막히면 멀리서 쏜다",
         "basis": [
-          "throughRatio+",
-          "shortRatio-"
+          "longShot+",
+          "throughRatio+"
         ]
       },
       "highs": [
@@ -716,19 +716,19 @@
           "k": "longGoal",
           "label": "중거리골 비율",
           "unit": "%",
-          "v": 0.193,
+          "v": 0.2,
           "avg": 0.095,
-          "z": 1.52,
+          "z": 1.63,
           "key": false
         },
         {
-          "k": "finesse",
-          "label": "감아차기 비율",
+          "k": "longShot",
+          "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.485,
-          "avg": 0.33,
-          "z": 1.32,
-          "key": false
+          "v": 0.283,
+          "avg": 0.184,
+          "z": 1.35,
+          "key": true
         }
       ],
       "lows": [
@@ -745,19 +745,19 @@
           "k": "boxGoal",
           "label": "박스안골 비율",
           "unit": "%",
-          "v": 0.8,
+          "v": 0.794,
           "avg": 0.885,
-          "z": -1.22,
+          "z": -1.32,
           "key": false
         },
         {
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.607,
+          "v": 0.608,
           "avg": 0.699,
           "z": -1.18,
-          "key": true
+          "key": false
         }
       ]
     },

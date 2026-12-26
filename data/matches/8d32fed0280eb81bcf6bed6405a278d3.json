@@ -1,6 +1,6 @@
 {
   "ouid": "8d32fed0280eb81bcf6bed6405a278d3",
-  "updated": "2026-12-26T18:07:00.390Z",
+  "updated": "2026-12-26T20:06:58.113Z",
   "knownMatchIds": [
     "6ab39d5ad851a50f2fbd19e4",
     "6ab39ad0452cc539077f3edd",
@@ -544,9 +544,737 @@
     "6b2faf0101514a63e95e15cb",
     "6b2faca03fefcf61b2ed1a25",
     "6b2faa442b5fed7420c3c92e",
-    "6b2fc0b2e30f023ed3d8b743"
+    "6b2fc0b2e30f023ed3d8b743",
+    "6b2ff13867d43306adedbfb9",
+    "6b2fe68589796d5037b3a92f"
   ],
   "matches": [
+    {
+      "matchId": "6b2ff13867d43306adedbfb9",
+      "matchType": 40,
+      "matchDate": "2026-12-26T17:03:30",
+      "result": "lose",
+      "goalFor": 0,
+      "goalAgainst": 7,
+      "opponentOuid": "d641b7f47c453f1aecdaa3cba2e0f63b",
+      "opponentNick": "버들마을닌자",
+      "stats": {
+        "possession": null,
+        "shootTotal": null,
+        "effectiveShoot": null,
+        "passTry": null,
+        "passSuccess": null,
+        "tackle": null,
+        "foul": null,
+        "corner": null
+      },
+      "lineup": [],
+      "oppLineup": [
+        {
+          "spId": 877000240,
+          "spPosition": 9,
+          "spGrade": 9
+        },
+        {
+          "spId": 861005419,
+          "spPosition": 18,
+          "spGrade": 9
+        },
+        {
+          "spId": 846005740,
+          "spPosition": 4,
+          "spGrade": 10
+        },
+        {
+          "spId": 868140601,
+          "spPosition": 6,
+          "spGrade": 9
+        },
+        {
+          "spId": 848184941,
+          "spPosition": 19,
+          "spGrade": 8
+        },
+        {
+          "spId": 320189362,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 201197655,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 867200145,
+          "spPosition": 11,
+          "spGrade": 8
+        },
+        {
+          "spId": 251202166,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 840205988,
+          "spPosition": 7,
+          "spGrade": 9
+        },
+        {
+          "spId": 239211004,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 828226753,
+          "spPosition": 0,
+          "spGrade": 11
+        },
+        {
+          "spId": 317229195,
+          "spPosition": 28,
+          "spGrade": 0
+        },
+        {
+          "spId": 851229880,
+          "spPosition": 3,
+          "spGrade": 9
+        },
+        {
+          "spId": 868230025,
+          "spPosition": 17,
+          "spGrade": 8
+        },
+        {
+          "spId": 298236586,
+          "spPosition": 28,
+          "spGrade": 2
+        },
+        {
+          "spId": 324241497,
+          "spPosition": 28,
+          "spGrade": 0
+        },
+        {
+          "spId": 851260592,
+          "spPosition": 25,
+          "spGrade": 9
+        }
+      ],
+      "styleRaw": {
+        "end": 2,
+        "pos": 0,
+        "rt": 0,
+        "dr": 0,
+        "off": 0,
+        "ck": 0,
+        "fl": 0,
+        "cd": 0,
+        "pT": 0,
+        "pS": 0,
+        "spT": 0,
+        "lpT": 0,
+        "tpT": 0,
+        "lobT": 0,
+        "sT": 0,
+        "eS": 0,
+        "g": 0,
+        "gH": 0,
+        "sO": 0,
+        "gO": 0,
+        "gI": 0,
+        "gSet": 0,
+        "tT": 0,
+        "tS": 0,
+        "bT": 0,
+        "ga": 7
+      },
+      "ctrl": null,
+      "cards": {
+        "y": 0,
+        "r": 0
+      },
+      "pStats": [],
+      "shots": [],
+      "oppGoals": [
+        763,
+        2604,
+        2811,
+        2877,
+        3519,
+        4278,
+        4665
+      ]
+    },
+    {
+      "matchId": "6b2fe68589796d5037b3a92f",
+      "matchType": 40,
+      "matchDate": "2026-12-26T16:19:56",
+      "result": "win",
+      "goalFor": 11,
+      "goalAgainst": 0,
+      "opponentOuid": "d641b7f47c453f1aecdaa3cba2e0f63b",
+      "opponentNick": "버들마을닌자",
+      "stats": {
+        "possession": 55,
+        "shootTotal": 18,
+        "effectiveShoot": 12,
+        "passTry": 94,
+        "passSuccess": 89,
+        "tackle": 13,
+        "foul": 1,
+        "corner": 0
+      },
+      "lineup": [
+        {
+          "spId": 845001615,
+          "spPosition": 6,
+          "spGrade": 10
+        },
+        {
+          "spId": 867009676,
+          "spPosition": 25,
+          "spGrade": 10
+        },
+        {
+          "spId": 218178518,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 868190045,
+          "spPosition": 18,
+          "spGrade": 10
+        },
+        {
+          "spId": 284190456,
+          "spPosition": 28,
+          "spGrade": 8
+        },
+        {
+          "spId": 256192448,
+          "spPosition": 0,
+          "spGrade": 11
+        },
+        {
+          "spId": 225202966,
+          "spPosition": 28,
+          "spGrade": 5
+        },
+        {
+          "spId": 834203574,
+          "spPosition": 28,
+          "spGrade": 4
+        },
+        {
+          "spId": 237203965,
+          "spPosition": 28,
+          "spGrade": 2
+        },
+        {
+          "spId": 217204935,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 845222481,
+          "spPosition": 4,
+          "spGrade": 11
+        },
+        {
+          "spId": 828226753,
+          "spPosition": 28,
+          "spGrade": 8
+        },
+        {
+          "spId": 848231866,
+          "spPosition": 9,
+          "spGrade": 11
+        },
+        {
+          "spId": 863239231,
+          "spPosition": 7,
+          "spGrade": 9
+        },
+        {
+          "spId": 863241486,
+          "spPosition": 3,
+          "spGrade": 10
+        },
+        {
+          "spId": 867242964,
+          "spPosition": 19,
+          "spGrade": 10
+        },
+        {
+          "spId": 863251854,
+          "spPosition": 11,
+          "spGrade": 10
+        },
+        {
+          "spId": 863277643,
+          "spPosition": 17,
+          "spGrade": 10
+        }
+      ],
+      "oppLineup": [
+        {
+          "spId": 802007289,
+          "spPosition": 4,
+          "spGrade": 6
+        },
+        {
+          "spId": 289020801,
+          "spPosition": 27,
+          "spGrade": 5
+        },
+        {
+          "spId": 814039943,
+          "spPosition": 19,
+          "spGrade": 10
+        },
+        {
+          "spId": 848054050,
+          "spPosition": 26,
+          "spGrade": 10
+        },
+        {
+          "spId": 289121944,
+          "spPosition": 13,
+          "spGrade": 6
+        },
+        {
+          "spId": 818152908,
+          "spPosition": 8,
+          "spGrade": 7
+        },
+        {
+          "spId": 101167198,
+          "spPosition": 21,
+          "spGrade": 11
+        },
+        {
+          "spId": 320189362,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 508193080,
+          "spPosition": 0,
+          "spGrade": 7
+        },
+        {
+          "spId": 201197655,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 825201535,
+          "spPosition": 6,
+          "spGrade": 2
+        },
+        {
+          "spId": 251202166,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 291205988,
+          "spPosition": 2,
+          "spGrade": 5
+        },
+        {
+          "spId": 239211004,
+          "spPosition": 28,
+          "spGrade": 1
+        },
+        {
+          "spId": 317229195,
+          "spPosition": 28,
+          "spGrade": 0
+        },
+        {
+          "spId": 101230025,
+          "spPosition": 23,
+          "spGrade": 11
+        },
+        {
+          "spId": 298236586,
+          "spPosition": 28,
+          "spGrade": 2
+        },
+        {
+          "spId": 324241497,
+          "spPosition": 28,
+          "spGrade": 0
+        }
+      ],
+      "styleRaw": {
+        "end": 0,
+        "pos": 55,
+        "rt": 5.2,
+        "dr": 83,
+        "off": 1,
+        "ck": 0,
+        "fl": 1,
+        "cd": 0,
+        "pT": 94,
+        "pS": 89,
+        "spT": 70,
+        "lpT": 1,
+        "tpT": 21,
+        "lobT": 0,
+        "sT": 18,
+        "eS": 12,
+        "g": 11,
+        "gH": 1,
+        "sO": 2,
+        "gO": 2,
+        "gI": 9,
+        "gSet": 0,
+        "tT": 22,
+        "tS": 13,
+        "bT": 7,
+        "ga": 0
+      },
+      "ctrl": "keyboard",
+      "cards": {
+        "y": 0,
+        "r": 0
+      },
+      "pStats": [
+        [
+          845001615,
+          6,
+          0,
+          0,
+          7.8,
+          0,
+          3,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          867009676,
+          25,
+          5,
+          3,
+          9.8,
+          7,
+          13,
+          17,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          868190045,
+          18,
+          3,
+          5,
+          9.7,
+          6,
+          17,
+          21,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          256192448,
+          0,
+          0,
+          0,
+          8.5,
+          0,
+          4,
+          0,
+          0,
+          3,
+          0,
+          0,
+          5
+        ],
+        [
+          845222481,
+          4,
+          0,
+          0,
+          7.2,
+          0,
+          3,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          848231866,
+          9,
+          0,
+          0,
+          8.7,
+          0,
+          14,
+          8,
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          863239231,
+          7,
+          0,
+          0,
+          6.9,
+          1,
+          6,
+          4,
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          863241486,
+          3,
+          0,
+          0,
+          8.4,
+          0,
+          3,
+          3,
+          5,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          867242964,
+          19,
+          2,
+          0,
+          9.3,
+          3,
+          9,
+          7,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          863251854,
+          11,
+          0,
+          1,
+          8.7,
+          0,
+          10,
+          4,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          863277643,
+          17,
+          1,
+          1,
+          8.6,
+          1,
+          7,
+          5,
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      ],
+      "shots": [
+        [
+          511,
+          0.87,
+          0.47,
+          3,
+          2,
+          867009676,
+          868190045
+        ],
+        [
+          744,
+          0.91,
+          0.56,
+          2,
+          2,
+          863239231,
+          868190045
+        ],
+        [
+          871,
+          0.93,
+          0.38,
+          3,
+          2,
+          867009676,
+          863277643
+        ],
+        [
+          1266,
+          0.84,
+          0.51,
+          3,
+          2,
+          868190045,
+          863251854
+        ],
+        [
+          1560,
+          0.88,
+          0.51,
+          2,
+          6,
+          868190045,
+          848231866
+        ],
+        [
+          2231,
+          0.89,
+          0.43,
+          3,
+          2,
+          868190045,
+          867009676
+        ],
+        [
+          2390,
+          0.88,
+          0.63,
+          2,
+          2,
+          867009676,
+          868190045
+        ],
+        [
+          2832,
+          0.87,
+          0.56,
+          3,
+          6,
+          867242964,
+          867009676
+        ],
+        [
+          2863,
+          0.91,
+          0.4,
+          2,
+          6,
+          868190045,
+          867009676
+        ],
+        [
+          3595,
+          0.88,
+          0.4,
+          3,
+          2,
+          867009676,
+          868190045
+        ],
+        [
+          3756,
+          0.9,
+          0.35,
+          1,
+          2,
+          867242964,
+          867009676
+        ],
+        [
+          3775,
+          0.97,
+          0.62,
+          3,
+          1,
+          863277643,
+          0
+        ],
+        [
+          4168,
+          0.88,
+          0.58,
+          2,
+          2,
+          867009676,
+          868190045
+        ],
+        [
+          4696,
+          0.9,
+          0.55,
+          3,
+          6,
+          868190045,
+          867009676
+        ],
+        [
+          4954,
+          0.97,
+          0.44,
+          3,
+          3,
+          867242964,
+          868190045
+        ],
+        [
+          5138,
+          0.9,
+          0.48,
+          3,
+          2,
+          867009676,
+          868190045
+        ],
+        [
+          5312,
+          0.93,
+          0.4,
+          2,
+          6,
+          868190045,
+          867242964
+        ],
+        [
+          5560,
+          0.84,
+          0.44,
+          3,
+          2,
+          867009676,
+          868190045
+        ]
+      ],
+      "oppGoals": []
+    },
     {
       "matchId": "6b2fc0b2e30f023ed3d8b743",
       "matchType": 50,
