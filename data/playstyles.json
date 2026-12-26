@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:08:39.354Z",
+  "updated": "2026-12-26T18:08:26.303Z",
   "baselineUpdated": "2026-12-14T08:23:32.000Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -147,27 +147,27 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.235,
+          "v": 0.236,
           "avg": 0.133,
-          "z": 2.23,
+          "z": 2.25,
           "key": true
         },
         {
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 5.36,
+          "v": 5.4,
           "avg": 4.337,
-          "z": 1.2,
+          "z": 1.25,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.452,
+          "v": 0.466,
           "avg": 0.33,
-          "z": 1.04,
+          "z": 1.16,
           "key": false
         }
       ],
@@ -176,19 +176,10 @@
           "k": "dribble",
           "label": "경기당 드리블",
           "unit": "",
-          "v": 59.84,
+          "v": 60,
           "avg": 78.402,
-          "z": -2.01,
+          "z": -2,
           "key": true
-        },
-        {
-          "k": "finish",
-          "label": "결정력",
-          "unit": "%",
-          "v": 0.369,
-          "avg": 0.481,
-          "z": -1.69,
-          "key": false
         },
         {
           "k": "poss",
@@ -196,6 +187,15 @@
           "unit": "avg%",
           "v": 46.34,
           "avg": 50.544,
+          "z": -1.45,
+          "key": false
+        },
+        {
+          "k": "finish",
+          "label": "결정력",
+          "unit": "%",
+          "v": 0.385,
+          "avg": 0.481,
           "z": -1.45,
           "key": false
         }
@@ -764,42 +764,40 @@
     "c4d139e665756377869b9a9dfc998e6b": {
       "games": 50,
       "style": {
-        "name": "카운터 러너",
-        "line": "공 내주고 스루 받아 라인 뒤로",
+        "name": "무모한 침투",
+        "line": "패스도 침투도 일단 던지고 본다",
         "basis": [
-          "poss-",
-          "throughRatio+",
-          "offside+"
-        ],
-        "rare": true
+          "offside+",
+          "passRate-"
+        ]
       },
       "highs": [
         {
           "k": "offside",
           "label": "오프사이드",
           "unit": "",
-          "v": 0.92,
+          "v": 0.88,
           "avg": 0.465,
-          "z": 2.2,
+          "z": 2.01,
           "key": true
+        },
+        {
+          "k": "ga",
+          "label": "경기당 실점",
+          "unit": "",
+          "v": 3.24,
+          "avg": 2.623,
+          "z": 1.1,
+          "key": false
         },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.214,
+          "v": 0.206,
           "avg": 0.117,
-          "z": 1.17,
+          "z": 1.08,
           "key": false
-        },
-        {
-          "k": "throughRatio",
-          "label": "스루패스 비율",
-          "unit": "%",
-          "v": 0.181,
-          "avg": 0.133,
-          "z": 1.04,
-          "key": true
         }
       ],
       "lows": [
@@ -807,27 +805,27 @@
           "k": "passRate",
           "label": "패스 성공률",
           "unit": "%",
-          "v": 0.841,
+          "v": 0.84,
           "avg": 0.89,
-          "z": -2.65,
-          "key": false
+          "z": -2.69,
+          "key": true
         },
         {
           "k": "poss",
           "label": "점유율",
           "unit": "avg%",
-          "v": 45.36,
+          "v": 45.42,
           "avg": 50.544,
-          "z": -1.79,
-          "key": true
+          "z": -1.77,
+          "key": false
         },
         {
           "k": "dribble",
           "label": "경기당 드리블",
           "unit": "",
-          "v": 62.7,
+          "v": 62.86,
           "avg": 78.402,
-          "z": -1.7,
+          "z": -1.69,
           "key": false
         }
       ]
