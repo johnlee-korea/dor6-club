@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T20:08:47.635Z",
+  "updated": "2026-12-27T22:08:31.607Z",
   "week": {
-    "from": "2026-12-20T20:08:47.635Z",
+    "from": "2026-12-20T22:08:31.607Z",
     "rows": [
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -18,18 +18,18 @@
         "winRate": 49
       },
       {
-        "ouid": "8d32fed0280eb81bcf6bed6405a278d3",
-        "nick": "chelse굴리트",
-        "games": 65,
-        "wins": 31,
-        "winRate": 48
-      },
-      {
         "ouid": "b80a06acac01ad21b0aa609c2699d58b",
         "nick": "Dor6똘콩스",
         "games": 63,
         "wins": 30,
         "winRate": 48
+      },
+      {
+        "ouid": "8d32fed0280eb81bcf6bed6405a278d3",
+        "nick": "chelse굴리트",
+        "games": 62,
+        "wins": 31,
+        "winRate": 50
       },
       {
         "ouid": "980d209770b51f1cc39d22e82cb2d01c",
@@ -1198,8 +1198,9 @@
       }
     },
     "3fb6b5444deacd8c1a0114c7d7369b78": {
-      "games": 364,
+      "games": 365,
       "form": [
+        "draw",
         "win",
         "lose",
         "lose",
@@ -1208,13 +1209,9 @@
         "draw",
         "draw",
         "lose",
-        "lose",
-        "win"
+        "lose"
       ],
-      "streak": {
-        "type": "win",
-        "n": 1
-      },
+      "streak": null,
       "rivals": {
         "nemesis": null,
         "prey": null,
