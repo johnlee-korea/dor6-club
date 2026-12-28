@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:09:43.422Z",
+  "updated": "2026-12-28T07:28:21.326Z",
   "baselineUpdated": "2026-12-27T22:42:57.337Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -776,56 +776,56 @@
           "k": "offside",
           "label": "오프사이드",
           "unit": "",
-          "v": 0.8,
+          "v": 0.78,
           "avg": 0.454,
-          "z": 1.62,
+          "z": 1.53,
           "key": false
         },
         {
           "k": "ga",
           "label": "경기당 실점",
           "unit": "",
-          "v": 3.34,
+          "v": 3.32,
           "avg": 2.544,
-          "z": 1.52,
+          "z": 1.49,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.474,
+          "v": 0.475,
           "avg": 0.376,
-          "z": 0.82,
+          "z": 0.83,
           "key": false
         }
       ],
       "lows": [
         {
-          "k": "poss",
-          "label": "점유율",
-          "unit": "avg%",
-          "v": 44.94,
-          "avg": 50.84,
-          "z": -2.08,
-          "key": true
-        },
-        {
           "k": "passRate",
           "label": "패스 성공률",
           "unit": "%",
-          "v": 0.845,
+          "v": 0.843,
           "avg": 0.886,
-          "z": -2.04,
+          "z": -2.14,
+          "key": true
+        },
+        {
+          "k": "poss",
+          "label": "점유율",
+          "unit": "avg%",
+          "v": 44.82,
+          "avg": 50.84,
+          "z": -2.12,
           "key": true
         },
         {
           "k": "dribble",
           "label": "경기당 드리블",
           "unit": "",
-          "v": 62.6,
+          "v": 62.14,
           "avg": 77.315,
-          "z": -1.74,
+          "z": -1.79,
           "key": false
         }
       ]
@@ -902,11 +902,11 @@
     "0ec85bc04c006744f49a284cd624bbbb": {
       "games": 50,
       "style": {
-        "name": "공격만 하는 한량",
-        "line": "수비는 남 일, 중거리는 내 일",
+        "name": "평화주의자",
+        "line": "안 뺏고, 안 넣는다",
         "basis": [
-          "longShot+",
-          "tackleTry-"
+          "tackleTry-",
+          "gf-"
         ]
       },
       "highs": [
@@ -920,50 +920,50 @@
           "key": false
         },
         {
-          "k": "longGoal",
-          "label": "중거리골 비율",
-          "unit": "%",
-          "v": 0.157,
-          "avg": 0.088,
-          "z": 1.08,
-          "key": false
-        },
-        {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.266,
+          "v": 0.26,
           "avg": 0.185,
-          "z": 1.07,
-          "key": true
+          "z": 0.99,
+          "key": false
+        },
+        {
+          "k": "longGoal",
+          "label": "중거리골 비율",
+          "unit": "%",
+          "v": 0.14,
+          "avg": 0.088,
+          "z": 0.82,
+          "key": false
         }
       ],
       "lows": [
         {
-          "k": "tackleTry",
-          "label": "태클 시도",
-          "unit": "",
-          "v": 10.76,
-          "avg": 16.158,
-          "z": -1.31,
-          "key": true
-        },
-        {
           "k": "gf",
           "label": "경기당 득점",
           "unit": "",
-          "v": 2.54,
+          "v": 2.42,
           "avg": 3.29,
-          "z": -1.24,
-          "key": false
+          "z": -1.43,
+          "key": true
         },
         {
-          "k": "boxGoal",
-          "label": "박스안골 비율",
+          "k": "tackleTry",
+          "label": "태클 시도",
+          "unit": "",
+          "v": 10.66,
+          "avg": 16.158,
+          "z": -1.33,
+          "key": true
+        },
+        {
+          "k": "effRate",
+          "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.827,
-          "avg": 0.894,
-          "z": -1.04,
+          "v": 0.747,
+          "avg": 0.803,
+          "z": -1.05,
           "key": false
         }
       ]
@@ -1594,10 +1594,9 @@
     "9052276188238316b9fc057307e0d58c": {
       "games": 50,
       "style": {
-        "name": "혼자 치고 가는",
-        "line": "짧은 패스는 생략, 직접 들고 간다",
+        "name": "짧은 패스 거부자",
+        "line": "옆으로 툭툭 주는 건 성미에 안 맞아",
         "basis": [
-          "dribble+",
           "shortRatio-"
         ]
       },
@@ -1612,21 +1611,21 @@
           "key": false
         },
         {
-          "k": "dribble",
-          "label": "경기당 드리블",
-          "unit": "",
-          "v": 84.44,
-          "avg": 77.315,
-          "z": 0.84,
-          "key": true
+          "k": "finish",
+          "label": "결정력",
+          "unit": "%",
+          "v": 0.544,
+          "avg": 0.473,
+          "z": 0.99,
+          "key": false
         },
         {
           "k": "gf",
           "label": "경기당 득점",
           "unit": "",
-          "v": 3.8,
+          "v": 3.82,
           "avg": 3.29,
-          "z": 0.84,
+          "z": 0.87,
           "key": false
         }
       ],
@@ -1635,18 +1634,18 @@
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.551,
+          "v": 0.561,
           "avg": 0.704,
-          "z": -1.81,
+          "z": -1.7,
           "key": true
         },
         {
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.061,
+          "v": 0.059,
           "avg": 0.14,
-          "z": -1.62,
+          "z": -1.65,
           "key": false
         },
         {
@@ -1655,7 +1654,7 @@
           "unit": "%",
           "v": 0.002,
           "avg": 0.014,
-          "z": -1.18,
+          "z": -1.2,
           "key": false
         }
       ]
