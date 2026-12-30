@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T04:09:11.771Z",
+  "updated": "2026-12-30T06:09:16.753Z",
   "week": {
-    "from": "2026-12-23T04:09:11.771Z",
+    "from": "2026-12-23T06:09:16.753Z",
     "rows": [
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -13,8 +13,8 @@
       {
         "ouid": "c4d139e665756377869b9a9dfc998e6b",
         "nick": "미도물산",
-        "games": 83,
-        "wins": 39,
+        "games": 85,
+        "wins": 40,
         "winRate": 47
       },
       {
@@ -34,9 +34,9 @@
       {
         "ouid": "0ec85bc04c006744f49a284cd624bbbb",
         "nick": "땜쟁",
-        "games": 69,
+        "games": 66,
         "wins": 27,
-        "winRate": 39
+        "winRate": 41
       }
     ]
   },
@@ -515,20 +515,23 @@
       }
     },
     "c4d139e665756377869b9a9dfc998e6b": {
-      "games": 527,
+      "games": 529,
       "form": [
+        "win",
+        "draw",
         "draw",
         "win",
         "draw",
         "lose",
         "draw",
         "win",
-        "win",
-        "lose",
         "win",
         "lose"
       ],
-      "streak": null,
+      "streak": {
+        "type": "win",
+        "n": 1
+      },
       "rivals": {
         "nemesis": null,
         "prey": null,
@@ -1107,17 +1110,17 @@
       }
     },
     "10512ddbc79f7b043f02f62eac238b37": {
-      "games": 488,
+      "games": 492,
       "form": [
         "win",
         "draw",
         "lose",
         "draw",
-        "lose",
+        "win",
+        "draw",
         "lose",
         "draw",
         "lose",
-        "win",
         "lose"
       ],
       "streak": {
