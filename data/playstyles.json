@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:08:12.656Z",
+  "updated": "2026-12-30T22:08:24.283Z",
   "baselineUpdated": "2026-12-27T22:42:57.337Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1249,11 +1249,11 @@
     "b80a06acac01ad21b0aa609c2699d58b": {
       "games": 50,
       "style": {
-        "name": "투박한 타깃맨",
-        "line": "감아차기는 모른다, 머리로 들이받는다",
+        "name": "발리 난사",
+        "line": "떨어지는 공마다 발리, 결과는 하늘에",
         "basis": [
-          "headShot+",
-          "finesse-"
+          "volley+",
+          "finish-"
         ]
       },
       "highs": [
@@ -1261,28 +1261,28 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 21.94,
+          "v": 22.04,
           "avg": 16.158,
-          "z": 1.4,
+          "z": 1.42,
           "key": false
         },
         {
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.123,
+          "v": 0.107,
           "avg": 0.06,
-          "z": 1.32,
-          "key": false
+          "z": 0.97,
+          "key": true
         },
         {
-          "k": "headShot",
-          "label": "헤더 슈팅 비율",
+          "k": "lowShot",
+          "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.258,
-          "avg": 0.161,
-          "z": 1.18,
-          "key": true
+          "v": 0.163,
+          "avg": 0.108,
+          "z": 0.79,
+          "key": false
         }
       ],
       "lows": [
@@ -1290,27 +1290,27 @@
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 3.5,
+          "v": 3.48,
           "avg": 4.317,
-          "z": -1.06,
+          "z": -1.09,
           "key": false
         },
         {
           "k": "lateGoal",
           "label": "후반 득점 비율",
           "unit": "%",
-          "v": 0.516,
+          "v": 0.517,
           "avg": 0.585,
           "z": -0.83,
           "key": false
         },
         {
-          "k": "finesse",
-          "label": "감아차기 비율",
+          "k": "finish",
+          "label": "결정력",
           "unit": "%",
-          "v": 0.282,
-          "avg": 0.376,
-          "z": -0.79,
+          "v": 0.418,
+          "avg": 0.473,
+          "z": -0.77,
           "key": true
         }
       ]
@@ -1883,7 +1883,7 @@
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.22,
+          "v": 0.221,
           "avg": 0.108,
           "z": 1.63,
           "key": true
@@ -1892,17 +1892,17 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.204,
+          "v": 0.206,
           "avg": 0.14,
-          "z": 1.31,
+          "z": 1.35,
           "key": false
         },
         {
-          "k": "passRate",
-          "label": "패스 성공률",
-          "unit": "%",
-          "v": 0.906,
-          "avg": 0.886,
+          "k": "setGoal",
+          "label": "세트피스골",
+          "unit": "",
+          "v": 0.16,
+          "avg": 0.079,
           "z": 0.98,
           "key": false
         }
@@ -1932,7 +1932,7 @@
           "unit": "%",
           "v": 0.026,
           "avg": 0.049,
-          "z": -1.02,
+          "z": -1.03,
           "key": false
         }
       ]
