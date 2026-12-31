@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T08:08:08.557Z",
+  "updated": "2026-12-31T10:08:26.503Z",
   "week": {
-    "from": "2026-12-24T08:08:08.557Z",
+    "from": "2026-12-24T10:08:26.503Z",
     "rows": [
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -13,8 +13,8 @@
       {
         "ouid": "b80a06acac01ad21b0aa609c2699d58b",
         "nick": "Dor6똘콩스",
-        "games": 91,
-        "wins": 48,
+        "games": 93,
+        "wins": 49,
         "winRate": 53
       },
       {
@@ -562,23 +562,20 @@
       }
     },
     "0ec85bc04c006744f49a284cd624bbbb": {
-      "games": 1146,
+      "games": 1151,
       "form": [
+        "draw",
+        "lose",
+        "win",
+        "win",
+        "lose",
         "lose",
         "win",
         "lose",
         "win",
-        "lose",
-        "win",
-        "lose",
-        "lose",
-        "win",
-        "win"
+        "lose"
       ],
-      "streak": {
-        "type": "lose",
-        "n": 1
-      },
+      "streak": null,
       "rivals": {
         "nemesis": {
           "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -743,18 +740,18 @@
       }
     },
     "b80a06acac01ad21b0aa609c2699d58b": {
-      "games": 1230,
+      "games": 1232,
       "form": [
         "lose",
         "win",
+        "lose",
+        "win",
         "draw",
         "win",
         "lose",
         "lose",
         "draw",
-        "win",
-        "win",
-        "lose"
+        "win"
       ],
       "streak": {
         "type": "lose",
@@ -1070,20 +1067,23 @@
       }
     },
     "980d209770b51f1cc39d22e82cb2d01c": {
-      "games": 581,
+      "games": 584,
       "form": [
+        "lose",
+        "draw",
+        "lose",
         "draw",
         "win",
         "draw",
         "lose",
         "win",
         "lose",
-        "win",
-        "lose",
-        "draw",
-        "lose"
+        "win"
       ],
-      "streak": null,
+      "streak": {
+        "type": "lose",
+        "n": 1
+      },
       "rivals": {
         "nemesis": null,
         "prey": {
@@ -1254,22 +1254,22 @@
       }
     },
     "64d5372f6d0a5b9e4e9a3d3a2ff9dfb5": {
-      "games": 481,
+      "games": 483,
       "form": [
         "lose",
         "lose",
         "lose",
-        "win",
-        "win",
         "lose",
-        "draw",
+        "lose",
+        "win",
+        "win",
         "lose",
         "draw",
         "lose"
       ],
       "streak": {
         "type": "lose",
-        "n": 3
+        "n": 5
       },
       "rivals": {
         "nemesis": {
