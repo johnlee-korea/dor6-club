@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:08:24.283Z",
+  "updated": "2026-12-31T00:08:53.315Z",
   "baselineUpdated": "2026-12-27T22:42:57.337Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1249,11 +1249,11 @@
     "b80a06acac01ad21b0aa609c2699d58b": {
       "games": 50,
       "style": {
-        "name": "발리 난사",
-        "line": "떨어지는 공마다 발리, 결과는 하늘에",
+        "name": "도륙 정신 계승자",
+        "line": "공 아니면 발목, 클럽명에 충실한 수비",
         "basis": [
-          "volley+",
-          "finish-"
+          "tackleTry+",
+          "foul+"
         ]
       },
       "highs": [
@@ -1261,28 +1261,28 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 22.04,
+          "v": 21.94,
           "avg": 16.158,
-          "z": 1.42,
-          "key": false
+          "z": 1.4,
+          "key": true
         },
         {
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.107,
+          "v": 0.104,
           "avg": 0.06,
-          "z": 0.97,
-          "key": true
+          "z": 0.92,
+          "key": false
         },
         {
-          "k": "lowShot",
-          "label": "땅볼 슈팅 비율",
-          "unit": "%",
-          "v": 0.163,
-          "avg": 0.108,
-          "z": 0.79,
-          "key": false
+          "k": "foul",
+          "label": "파울",
+          "unit": "",
+          "v": 1.22,
+          "avg": 0.949,
+          "z": 0.77,
+          "key": true
         }
       ],
       "lows": [
@@ -1290,28 +1290,28 @@
           "k": "block",
           "label": "블락 시도",
           "unit": "",
-          "v": 3.48,
+          "v": 3.5,
           "avg": 4.317,
-          "z": -1.09,
+          "z": -1.06,
           "key": false
         },
         {
           "k": "lateGoal",
           "label": "후반 득점 비율",
           "unit": "%",
-          "v": 0.517,
+          "v": 0.507,
           "avg": 0.585,
-          "z": -0.83,
+          "z": -0.94,
           "key": false
         },
         {
           "k": "finish",
           "label": "결정력",
           "unit": "%",
-          "v": 0.418,
+          "v": 0.411,
           "avg": 0.473,
-          "z": -0.77,
-          "key": true
+          "z": -0.87,
+          "key": false
         }
       ]
     },
@@ -1883,9 +1883,9 @@
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
           "unit": "%",
-          "v": 0.221,
+          "v": 0.218,
           "avg": 0.108,
-          "z": 1.63,
+          "z": 1.6,
           "key": true
         },
         {
@@ -1912,27 +1912,27 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.48,
+          "v": 0.478,
           "avg": 0.549,
-          "z": -1.23,
+          "z": -1.26,
           "key": false
         },
         {
           "k": "corner",
           "label": "코너킥",
           "unit": "",
-          "v": 0.9,
+          "v": 0.96,
           "avg": 1.46,
-          "z": -1.2,
+          "z": -1.07,
           "key": false
         },
         {
           "k": "longRatio",
           "label": "롱패스 비율",
           "unit": "%",
-          "v": 0.026,
+          "v": 0.027,
           "avg": 0.049,
-          "z": -1.03,
+          "z": -0.97,
           "key": false
         }
       ]

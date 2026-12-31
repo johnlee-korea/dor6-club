@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T22:08:24.283Z",
+  "updated": "2026-12-31T00:08:53.315Z",
   "week": {
-    "from": "2026-12-23T22:08:24.283Z",
+    "from": "2026-12-24T00:08:53.315Z",
     "rows": [
       {
         "ouid": "2dd2edb174f63716078ffc324199edd1",
@@ -13,7 +13,7 @@
       {
         "ouid": "b80a06acac01ad21b0aa609c2699d58b",
         "nick": "Dor6똘콩스",
-        "games": 90,
+        "games": 91,
         "wins": 48,
         "winRate": 53
       },
@@ -740,8 +740,9 @@
       }
     },
     "b80a06acac01ad21b0aa609c2699d58b": {
-      "games": 1229,
+      "games": 1230,
       "form": [
+        "lose",
         "win",
         "draw",
         "win",
@@ -750,11 +751,10 @@
         "draw",
         "win",
         "win",
-        "lose",
-        "win"
+        "lose"
       ],
       "streak": {
-        "type": "win",
+        "type": "lose",
         "n": 1
       },
       "rivals": {
@@ -1201,22 +1201,22 @@
       }
     },
     "3fb6b5444deacd8c1a0114c7d7369b78": {
-      "games": 372,
+      "games": 377,
       "form": [
         "win",
+        "win",
+        "lose",
         "lose",
         "lose",
         "win",
         "lose",
-        "win",
         "lose",
-        "draw",
         "win",
         "lose"
       ],
       "streak": {
         "type": "win",
-        "n": 1
+        "n": 2
       },
       "rivals": {
         "nemesis": null,
