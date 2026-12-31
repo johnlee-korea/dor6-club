@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:08:53.315Z",
+  "updated": "2026-12-31T02:08:23.748Z",
   "baselineUpdated": "2026-12-27T22:42:57.337Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -695,11 +695,11 @@
     "2dd2edb174f63716078ffc324199edd1": {
       "games": 50,
       "style": {
-        "name": "건너뛰는 패서",
-        "line": "옆 패스는 건너뛰고 바로 뒷공간",
+        "name": "스루 아니면 중거리",
+        "line": "뚫리면 찔러주고, 막히면 멀리서 쏜다",
         "basis": [
-          "throughRatio+",
-          "shortRatio-"
+          "longShot+",
+          "throughRatio+"
         ]
       },
       "highs": [
@@ -707,19 +707,19 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.304,
+          "v": 0.299,
           "avg": 0.14,
-          "z": 3.36,
+          "z": 3.26,
           "key": true
         },
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.265,
+          "v": 0.271,
           "avg": 0.185,
-          "z": 1.06,
-          "key": false
+          "z": 1.14,
+          "key": true
         },
         {
           "k": "offside",
@@ -745,18 +745,18 @@
           "k": "shortRatio",
           "label": "짧은 패스 비율",
           "unit": "%",
-          "v": 0.606,
+          "v": 0.611,
           "avg": 0.704,
-          "z": -1.17,
-          "key": true
+          "z": -1.11,
+          "key": false
         },
         {
-          "k": "lobRatio",
-          "label": "띄우는 패스 비율",
-          "unit": "%",
-          "v": 0.003,
-          "avg": 0.014,
-          "z": -1.1,
+          "k": "gf",
+          "label": "경기당 득점",
+          "unit": "",
+          "v": 2.62,
+          "avg": 3.29,
+          "z": -1.11,
           "key": false
         }
       ]
@@ -1755,18 +1755,18 @@
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.104,
+          "v": 0.11,
           "avg": 0.06,
-          "z": 0.92,
+          "z": 1.04,
           "key": false
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.225,
+          "v": 0.228,
           "avg": 0.161,
-          "z": 0.77,
+          "z": 0.82,
           "key": true
         }
       ],
@@ -1775,27 +1775,27 @@
           "k": "tackleRate",
           "label": "태클 성공률",
           "unit": "%",
-          "v": 0.483,
+          "v": 0.484,
           "avg": 0.549,
-          "z": -1.18,
+          "z": -1.15,
           "key": false
         },
         {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.242,
+          "v": 0.252,
           "avg": 0.376,
-          "z": -1.13,
+          "z": -1.04,
           "key": true
         },
         {
           "k": "effRate",
           "label": "유효슈팅 비율",
           "unit": "%",
-          "v": 0.747,
+          "v": 0.751,
           "avg": 0.803,
-          "z": -1.05,
+          "z": -0.97,
           "key": false
         }
       ]
