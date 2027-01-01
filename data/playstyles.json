@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:09:25.246Z",
+  "updated": "2027-01-01T00:09:15.325Z",
   "baselineUpdated": "2026-12-27T22:42:57.337Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -1744,48 +1744,48 @@
           "k": "tackleTry",
           "label": "태클 시도",
           "unit": "",
-          "v": 22.54,
+          "v": 22.22,
           "avg": 16.158,
-          "z": 1.55,
+          "z": 1.47,
           "key": false
         },
         {
           "k": "volley",
           "label": "발리 비율",
           "unit": "%",
-          "v": 0.11,
+          "v": 0.112,
           "avg": 0.06,
-          "z": 1.04,
+          "z": 1.08,
           "key": false
         },
         {
           "k": "headShot",
           "label": "헤더 슈팅 비율",
           "unit": "%",
-          "v": 0.228,
+          "v": 0.247,
           "avg": 0.161,
-          "z": 0.82,
+          "z": 1.04,
           "key": true
         }
       ],
       "lows": [
         {
-          "k": "tackleRate",
-          "label": "태클 성공률",
-          "unit": "%",
-          "v": 0.484,
-          "avg": 0.549,
-          "z": -1.15,
-          "key": false
-        },
-        {
           "k": "finesse",
           "label": "감아차기 비율",
           "unit": "%",
-          "v": 0.252,
+          "v": 0.244,
           "avg": 0.376,
-          "z": -1.04,
+          "z": -1.11,
           "key": true
+        },
+        {
+          "k": "tackleRate",
+          "label": "태클 성공률",
+          "unit": "%",
+          "v": 0.489,
+          "avg": 0.549,
+          "z": -1.08,
+          "key": false
         },
         {
           "k": "effRate",

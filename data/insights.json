@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:09:25.246Z",
+  "updated": "2027-01-01T00:09:15.325Z",
   "seasonId": "s6",
   "seasonName": "시즌6",
   "seasonStart": "2026-10-29",
@@ -3873,30 +3873,52 @@
       "games": 146,
       "ace": [
         {
-          "spId": 234162835,
-          "group": "GK",
-          "pos": 0,
+          "spId": 845001419,
+          "group": "CB",
+          "pos": 6,
           "games": 19,
-          "metric": "sav",
-          "value": 2.95,
-          "base": 2.74,
-          "z": 0.28,
-          "title": null,
+          "metric": "int",
+          "value": 2.79,
+          "base": 1.84,
+          "z": 1.54,
+          "title": {
+            "emoji": "🚧",
+            "name": "길목 차단기"
+          },
           "goals": 0,
           "assists": 0
         },
         {
-          "spId": 234173373,
+          "spId": 804263063,
           "group": "GK",
           "pos": 0,
-          "games": 81,
+          "games": 21,
           "metric": "rt",
-          "value": 6.21,
+          "value": 6.7,
           "base": 6.24,
-          "z": -0.08,
-          "title": null,
+          "z": 1.27,
+          "title": {
+            "emoji": "⭐",
+            "name": "믿을맨"
+          },
           "goals": 0,
           "assists": 0
+        },
+        {
+          "spId": 868007512,
+          "group": "ST",
+          "pos": 25,
+          "games": 11,
+          "metric": "win",
+          "value": 1.09,
+          "base": 0.71,
+          "z": 1.02,
+          "title": {
+            "emoji": "🥷",
+            "name": "볼 탈취왕"
+          },
+          "goals": 8,
+          "assists": 6
         }
       ],
       "goalMins": {
