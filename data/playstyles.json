@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:08:15.437Z",
+  "updated": "2027-01-01T20:08:48.482Z",
   "baselineUpdated": "2026-12-27T22:42:57.337Z",
   "baselineSource": "공식경기 1on1 랭킹 1~1000위 샘플, 최근 15경기",
   "baselineSampleSize": 150,
@@ -695,11 +695,11 @@
     "2dd2edb174f63716078ffc324199edd1": {
       "games": 50,
       "style": {
-        "name": "오프사이드 공장",
-        "line": "스루패스 버튼 닳는 오프사이드 제조기",
+        "name": "스루 아니면 중거리",
+        "line": "뚫리면 찔러주고, 막히면 멀리서 쏜다",
         "basis": [
-          "throughRatio+",
-          "offside+"
+          "longShot+",
+          "throughRatio+"
         ]
       },
       "highs": [
@@ -707,31 +707,40 @@
           "k": "throughRatio",
           "label": "스루패스 비율",
           "unit": "%",
-          "v": 0.27,
+          "v": 0.265,
           "avg": 0.14,
-          "z": 2.67,
-          "key": true
-        },
-        {
-          "k": "offside",
-          "label": "오프사이드",
-          "unit": "",
-          "v": 0.78,
-          "avg": 0.454,
-          "z": 1.53,
+          "z": 2.57,
           "key": true
         },
         {
           "k": "longShot",
           "label": "중거리 슈팅 비율",
           "unit": "%",
-          "v": 0.296,
+          "v": 0.301,
           "avg": 0.185,
-          "z": 1.47,
+          "z": 1.53,
+          "key": true
+        },
+        {
+          "k": "offside",
+          "label": "오프사이드",
+          "unit": "",
+          "v": 0.76,
+          "avg": 0.454,
+          "z": 1.43,
           "key": false
         }
       ],
       "lows": [
+        {
+          "k": "wideShot",
+          "label": "측면 각도 슈팅",
+          "unit": "%",
+          "v": 0.194,
+          "avg": 0.297,
+          "z": -1.52,
+          "key": false
+        },
         {
           "k": "lowShot",
           "label": "땅볼 슈팅 비율",
@@ -739,15 +748,6 @@
           "v": 0.007,
           "avg": 0.108,
           "z": -1.48,
-          "key": false
-        },
-        {
-          "k": "wideShot",
-          "label": "측면 각도 슈팅",
-          "unit": "%",
-          "v": 0.197,
-          "avg": 0.297,
-          "z": -1.47,
           "key": false
         },
         {
